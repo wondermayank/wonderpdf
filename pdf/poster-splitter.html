@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Poster Splitter — image to print-ready A4 tiles</title>
+<meta name="description" content="Blow an image up to any real-world size and get back print-ready A4 (or custom paper size) tiles that reassemble into it exactly. Free and private.">
+<meta name="keywords" content="poster, splitter, wonderpdf, free tool, online, no signup, project wondermayank">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://project.wondermayank.in/tools/pdf/poster-splitter.html">
+<meta property="og:title" content="Poster Splitter">
+<meta property="og:description" content="Blow an image up to any real-world size and get back print-ready A4 (or custom paper size) tiles that reassemble into it exactly. Free and private.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://project.wondermayank.in/tools/pdf/poster-splitter.html">
+<meta property="og:image" content="https://project.wondermayank.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poster Splitter">
+<meta name="twitter:description" content="Blow an image up to any real-world size and get back print-ready A4 (or custom paper size) tiles that reassemble into it exactly. Free and private.">
+<meta name="twitter:image" content="https://project.wondermayank.in/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://project.wondermayank.in/tools/pdf/poster-splitter.html#app",
+      "name": "Poster Splitter",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "description": "Blow an image up to any real-world size and get back print-ready A4 (or custom paper size) tiles that reassemble into it exactly. Free and private.",
+      "url": "https://project.wondermayank.in/tools/pdf/poster-splitter.html",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://project.wondermayank.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://project.wondermayank.in/tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WonderPDF — PDF Tools",
+          "item": "https://project.wondermayank.in/tools/pdf"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Poster Splitter",
+          "item": "https://project.wondermayank.in/tools/pdf/poster-splitter.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+:root{
+  --purple-600:#7C3AED;
+  --purple-400:#A78BFA;
+  --purple-300:#C4B5FD;
+  --blue-400:#60A5FA;
+  --blue-200:#B9D9DC;
+  --bg:#ffffff;
+  --bg-grad-a:#f5f3ff;
+  --bg-grad-b:#eff8fb;
+  --card-bg:rgba(255,255,255,0.6);
+  --card-border:rgba(255,255,255,0.8);
+  --text-strong:#241d3d;
+  --text-mid:#5b5570;
+  --text-soft:#8a84a0;
+  --field-bg:rgba(255,255,255,0.7);
+  --field-border:#e4defc;
+  --shadow-soft:0 8px 30px rgba(124,58,237,0.08);
+  --track:rgba(124,58,237,0.12);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141026;
+    --bg-grad-a:#191233;
+    --bg-grad-b:#101827;
+    --card-bg:rgba(255,255,255,0.06);
+    --card-border:rgba(255,255,255,0.12);
+    --text-strong:#f2eefd;
+    --text-mid:#c7c1dd;
+    --text-soft:#8f88ab;
+    --field-bg:rgba(255,255,255,0.06);
+    --field-border:rgba(167,139,250,0.28);
+    --shadow-soft:0 8px 30px rgba(0,0,0,0.35);
+    --track:rgba(167,139,250,0.2);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141026;
+  --bg-grad-a:#191233;
+  --bg-grad-b:#101827;
+  --card-bg:rgba(255,255,255,0.06);
+  --card-border:rgba(255,255,255,0.12);
+  --text-strong:#f2eefd;
+  --text-mid:#c7c1dd;
+  --text-soft:#8f88ab;
+  --field-bg:rgba(255,255,255,0.06);
+  --field-border:rgba(167,139,250,0.28);
+  --shadow-soft:0 8px 30px rgba(0,0,0,0.35);
+  --track:rgba(167,139,250,0.2);
+}
+
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:
+    radial-gradient(circle at 8% 0%, var(--bg-grad-a) 0%, transparent 45%),
+    radial-gradient(circle at 100% 20%, var(--bg-grad-b) 0%, transparent 40%),
+    var(--bg);
+  font-family: 'Segoe UI', ui-sans-serif, -apple-system, BlinkMacSystemFont, "Inter", Arial, sans-serif;
+  color:var(--text-strong);
+  min-height:100vh;
+  padding:28px 16px 60px;
+}
+.wrap{max-width:1080px;margin:0 auto;}
+
+.hero{display:flex;align-items:center;gap:16px;margin-bottom:26px;}
+.hero-badge{
+  width:52px;height:52px;flex:none;border-radius:16px;
+  background:linear-gradient(135deg,var(--purple-600),var(--blue-400));
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(124,58,237,0.28);
+}
+.hero h1{font-size:1.5rem;margin:0 0 2px;letter-spacing:-0.01em;}
+.hero p{margin:0;color:var(--text-mid);font-size:0.92rem;}
+
+.card{
+  background:var(--card-bg);
+  border:1px solid var(--card-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius:22px;
+  box-shadow:var(--shadow-soft);
+  padding:22px;
+  margin-bottom:18px;
+}
+.card h2{
+  font-size:0.98rem;margin:0 0 14px;display:flex;align-items:center;gap:9px;color:var(--text-strong);
+}
+.card h2 svg{flex:none;}
+
+.drop{
+  border:1.5px dashed var(--purple-300);
+  border-radius:18px;
+  padding:26px 16px;
+  text-align:center;
+  cursor:pointer;
+  transition:border-color .15s ease, background .15s ease;
+  background:var(--field-bg);
+}
+.drop.drag{border-color:var(--purple-600);background:rgba(124,58,237,0.06);}
+.drop input{display:none;}
+.drop-icon{margin:0 auto 10px;width:40px;height:40px;}
+.drop p{margin:0;color:var(--text-mid);font-size:0.88rem;}
+.drop strong{color:var(--purple-600);}
+
+.preview-strip{display:flex;gap:14px;align-items:center;margin-top:16px;}
+.thumb{
+  width:74px;height:74px;border-radius:14px;object-fit:cover;flex:none;
+  border:1px solid var(--card-border); box-shadow:var(--shadow-soft);
+}
+.meta{font-size:0.82rem;color:var(--text-mid);line-height:1.5;}
+.meta b{color:var(--text-strong);}
+
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.field{margin-bottom:14px;}
+.field label{display:block;font-size:0.78rem;color:var(--text-mid);margin-bottom:6px;font-weight:600;}
+.field input[type=number], .field select{
+  width:100%;padding:10px 12px;border-radius:12px;
+  border:1px solid var(--field-border);
+  background:var(--field-bg);color:var(--text-strong);
+  font-size:0.92rem;outline:none;
+  transition:border-color .12s ease, box-shadow .12s ease;
+}
+.field input[type=number]:focus, .field select:focus{
+  border-color:var(--purple-400);
+  box-shadow:0 0 0 3px rgba(167,139,250,0.22);
+}
+.unit-input{position:relative;}
+.unit-input span{
+  position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  font-size:0.78rem;color:var(--text-soft);
+}
+.lock-row{display:flex;align-items:center;gap:8px;margin:-4px 0 14px;}
+.lock-row label{font-size:0.82rem;color:var(--text-mid);cursor:pointer;user-select:none;}
+
+.toggle-row{display:flex;justify-content:space-between;align-items:center;padding:10px 2px;border-top:1px solid var(--field-border);}
+.toggle-row:first-of-type{border-top:none;}
+.toggle-row span{font-size:0.85rem;color:var(--text-strong);}
+.toggle-row small{display:block;color:var(--text-soft);font-size:0.74rem;margin-top:2px;}
+.switch{position:relative;width:42px;height:24px;flex:none;}
+.switch input{opacity:0;width:0;height:0;}
+.slider-tg{
+  position:absolute;inset:0;background:var(--track);border-radius:20px;cursor:pointer;transition:.15s;
+}
+.slider-tg:before{
+  content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;
+  background:#fff;border-radius:50%;transition:.15s;box-shadow:0 1px 3px rgba(0,0,0,0.25);
+}
+.switch input:checked + .slider-tg{background:linear-gradient(135deg,var(--purple-600),var(--blue-400));}
+.switch input:checked + .slider-tg:before{transform:translateX(18px);}
+
+.summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.stat{
+  background:var(--field-bg);border:1px solid var(--field-border);border-radius:14px;
+  padding:12px 14px;
+}
+.stat .num{font-size:1.3rem;font-weight:700;background:linear-gradient(135deg,var(--purple-600),var(--blue-400));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.stat .lbl{font-size:0.72rem;color:var(--text-soft);margin-top:2px;}
+.warn{
+  margin-top:12px;padding:11px 14px;border-radius:12px;font-size:0.82rem;
+  background:rgba(96,165,250,0.12);color:var(--text-mid);border:1px solid rgba(96,165,250,0.3);
+  display:flex;gap:8px;align-items:flex-start;
+}
+.warn.bad{background:rgba(196,181,253,0.18);border-color:var(--purple-300);}
+.warn svg{flex:none;margin-top:1px;}
+
+#previewCanvas{
+  width:100%;display:block;border-radius:16px;background:repeating-conic-gradient(#f4f2fb 0% 25%, #ffffff 0% 50%) 50%/16px 16px;
+  border:1px solid var(--field-border);
+}
+
+.gen-btn{
+  width:100%;padding:15px;border:none;border-radius:16px;cursor:pointer;
+  background:linear-gradient(135deg,var(--purple-600),var(--blue-400));
+  color:#fff;font-size:0.98rem;font-weight:600;letter-spacing:0.01em;
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  box-shadow:0 10px 26px rgba(124,58,237,0.3);
+  transition:transform .1s ease, box-shadow .1s ease;
+}
+.gen-btn:disabled{opacity:0.45;cursor:not-allowed;box-shadow:none;}
+.gen-btn:not(:disabled):active{transform:translateY(1px);}
+
+.progress-wrap{margin-top:14px;display:none;}
+.progress-wrap.show{display:block;}
+.progress-track{height:8px;border-radius:6px;background:var(--track);overflow:hidden;}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--purple-600),var(--blue-400));transition:width .15s ease;}
+.progress-txt{font-size:0.78rem;color:var(--text-mid);margin-top:7px;text-align:center;}
+
+.dl-row{display:flex;gap:10px;margin-top:14px;}
+.dl-btn{
+  flex:1;padding:13px;border-radius:14px;border:1px solid var(--purple-300);
+  background:var(--field-bg);color:var(--purple-600);font-weight:600;font-size:0.88rem;
+  cursor:pointer;display:none;align-items:center;justify-content:center;gap:8px;
+}
+.dl-btn.show{display:flex;}
+
+.footnote{text-align:center;color:var(--text-soft);font-size:0.76rem;margin-top:22px;line-height:1.6;}
+
+@media (max-width:640px){
+  .field-row{grid-template-columns:1fr;}
+  .summary-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="hero-badge">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+        <rect x="3" y="3" width="8" height="8" rx="2" fill="#fff" fill-opacity="0.95"/>
+        <rect x="13" y="3" width="8" height="8" rx="2" fill="#fff" fill-opacity="0.65"/>
+        <rect x="3" y="13" width="8" height="8" rx="2" fill="#fff" fill-opacity="0.65"/>
+        <rect x="13" y="13" width="8" height="8" rx="2" fill="#fff" fill-opacity="0.95"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Poster Splitter</h1>
+      <p>Blow an image up to a real-world size, get back print-ready A4 (or any paper) tiles that reassemble into it exactly.</p>
+    </div>
+  </div>
+
+  <!-- Upload -->
+  <div class="card">
+    <h2>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0-12l4.5 4.5M12 3L7.5 7.5M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="url(#g1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g1" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs></svg>
+      Your image
+    </h2>
+    <label class="drop" id="dropZone">
+      <input type="file" id="fileInput" accept="image/*">
+      <svg class="drop-icon" viewBox="0 0 48 48" fill="none">
+        <rect x="6" y="8" width="36" height="28" rx="6" fill="url(#g2)" fill-opacity="0.15"/>
+        <path d="M6 30l10-10 8 8 8-9 10 11" stroke="url(#g2)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="17" cy="17" r="3" fill="url(#g2)"/>
+        <defs><linearGradient id="g2" x1="6" y1="8" x2="42" y2="36"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs>
+      </svg>
+      <p><strong>Tap to upload</strong> or drag an image here</p>
+    </label>
+    <div class="preview-strip" id="previewStrip" style="display:none;">
+      <img class="thumb" id="thumbImg" alt="preview">
+      <div class="meta" id="thumbMeta"></div>
+    </div>
+  </div>
+
+  <!-- Size -->
+  <div class="card" id="sizeCard" style="display:none;">
+    <h2>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="url(#g3)" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="url(#g3)" stroke-width="2"/><defs><linearGradient id="g3" x1="3" y1="3" x2="21" y2="21"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs></svg>
+      Final printed size
+    </h2>
+    <div class="field-row">
+      <div class="field">
+        <label>Width</label>
+        <div class="unit-input"><input type="number" id="targetW" min="1" step="0.1" value="62"><span>cm</span></div>
+      </div>
+      <div class="field">
+        <label>Height</label>
+        <div class="unit-input"><input type="number" id="targetH" min="1" step="0.1" value="54"><span>cm</span></div>
+      </div>
+    </div>
+    <div class="lock-row">
+      <input type="checkbox" id="lockAspect" checked>
+      <label for="lockAspect">Lock to the image's own proportions (adjusts height automatically)</label>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Paper size</label>
+        <select id="paperSize">
+          <option value="21,29.7" selected>A4 (21 × 29.7 cm)</option>
+          <option value="29.7,42">A3 (29.7 × 42 cm)</option>
+          <option value="42,59.4">A2 (42 × 59.4 cm)</option>
+          <option value="21.59,27.94">US Letter (8.5 × 11 in)</option>
+          <option value="21.59,35.56">US Legal (8.5 × 14 in)</option>
+          <option value="custom">Custom…</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Sheet orientation</label>
+        <select id="orientation">
+          <option value="auto" selected>Auto (fewest sheets)</option>
+          <option value="portrait">Portrait</option>
+          <option value="landscape">Landscape</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row" id="customPaperRow" style="display:none;">
+      <div class="field">
+        <label>Custom sheet width</label>
+        <div class="unit-input"><input type="number" id="customPaperW" min="1" step="0.1" value="21"><span>cm</span></div>
+      </div>
+      <div class="field">
+        <label>Custom sheet height</label>
+        <div class="unit-input"><input type="number" id="customPaperH" min="1" step="0.1" value="29.7"><span>cm</span></div>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Trim margin (per sheet)</label>
+        <div class="unit-input"><input type="number" id="marginMm" min="0" step="1" value="8"><span>mm</span></div>
+      </div>
+      <div class="field">
+        <label>Overlap between sheets</label>
+        <div class="unit-input"><input type="number" id="overlapMm" min="0" step="1" value="5"><span>mm</span></div>
+      </div>
+    </div>
+
+    <div class="toggle-row">
+      <div><span>Crop &amp; alignment marks</span><small>Corner marks so neighbouring sheets line up</small></div>
+      <label class="switch"><input type="checkbox" id="cropMarks" checked><span class="slider-tg"></span></label>
+    </div>
+    <div class="toggle-row">
+      <div><span>Row/column labels</span><small>e.g. "R2 · C3" printed in the margin of each sheet</small></div>
+      <label class="switch"><input type="checkbox" id="pageLabels" checked><span class="slider-tg"></span></label>
+    </div>
+    <div class="toggle-row">
+      <div><span>Assembly guide page</span><small>An extra first page showing the full layout to follow while gluing</small></div>
+      <label class="switch"><input type="checkbox" id="guidePage" checked><span class="slider-tg"></span></label>
+    </div>
+    <div class="toggle-row">
+      <div><span>Lossless tiles (PNG)</span><small>Off uses high-quality JPEG — smaller file, still full resolution</small></div>
+      <label class="switch"><input type="checkbox" id="losslessPng" checked><span class="slider-tg"></span></label>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="card" id="summaryCard" style="display:none;">
+    <h2>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="url(#g4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="url(#g4)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g4" x1="2" y1="2" x2="22" y2="22"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs></svg>
+      Layout summary
+    </h2>
+    <div class="summary-grid">
+      <div class="stat"><div class="num" id="statCols">–</div><div class="lbl">columns</div></div>
+      <div class="stat"><div class="num" id="statRows">–</div><div class="lbl">rows</div></div>
+      <div class="stat"><div class="num" id="statSheets">–</div><div class="lbl">sheets total</div></div>
+    </div>
+    <div class="warn" id="dpiWarn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#7C3AED" stroke-width="2"/><path d="M12 8v5M12 16h.01" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"/></svg>
+      <span id="dpiWarnText">–</span>
+    </div>
+  </div>
+
+  <!-- Preview -->
+  <div class="card" id="previewCard" style="display:none;">
+    <h2>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" stroke="url(#g5)" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="url(#g5)" stroke-width="2"/><defs><linearGradient id="g5" x1="2" y1="5" x2="22" y2="19"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs></svg>
+      Cut-grid preview
+    </h2>
+    <canvas id="previewCanvas" width="900" height="600"></canvas>
+  </div>
+
+  <!-- Generate -->
+  <div class="card" id="genCard" style="display:none;">
+    <button class="gen-btn" id="genBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+      Generate print-ready PDF
+    </button>
+    <div class="progress-wrap" id="progressWrap">
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-txt" id="progressTxt">Preparing…</div>
+    </div>
+    <div class="dl-row">
+      <button class="dl-btn" id="dlBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download PDF
+      </button>
+    </div>
+  </div>
+
+  <p class="footnote">Tiles are cropped directly from your image's original pixels and placed at their true printed size — nothing is resampled down, so quality never drops below your source photo.</p>
+</div>
+
+<script>
+(function(){
+  let img = null, imgW = 0, imgH = 0, downloads = null;
+
+  claude.use("downloads").then(d => {
+    downloads = d;
+    if(!d){ document.getElementById('dlBtn').title = "Downloads aren't available in this view."; }
+  });
+
+  const $ = id => document.getElementById(id);
+  const dropZone = $('dropZone'), fileInput = $('fileInput');
+
+  dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('drag'); });
+  dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag'));
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault(); dropZone.classList.remove('drag');
+    if(e.dataTransfer.files && e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener('change', e => { if(e.target.files[0]) handleFile(e.target.files[0]); });
+
+  function handleFile(file){
+    if(!file.type.startsWith('image/')) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      const image = new Image();
+      image.onload = () => {
+        img = image; imgW = image.naturalWidth; imgH = image.naturalHeight;
+        $('thumbImg').src = ev.target.result;
+        $('thumbMeta').innerHTML = `<b>${file.name}</b><br>${imgW} × ${imgH}px &nbsp;·&nbsp; ${(file.size/1024/1024).toFixed(2)} MB`;
+        $('previewStrip').style.display = 'flex';
+        $('sizeCard').style.display = 'block';
+        $('summaryCard').style.display = 'block';
+        $('previewCard').style.display = 'block';
+        $('genCard').style.display = 'block';
+        if($('lockAspect').checked){ $('targetH').value = (parseFloat($('targetW').value) * imgH/imgW).toFixed(1); }
+        recompute();
+      };
+      image.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  // Lock aspect behaviour
+  $('targetW').addEventListener('input', () => {
+    if($('lockAspect').checked && imgW) $('targetH').value = (parseFloat($('targetW').value||0) * imgH/imgW).toFixed(1);
+    recompute();
+  });
+  $('targetH').addEventListener('input', () => {
+    if($('lockAspect').checked && imgH) $('targetW').value = (parseFloat($('targetH').value||0) * imgW/imgH).toFixed(1);
+    recompute();
+  });
+  ['lockAspect','orientation','marginMm','overlapMm','cropMarks','pageLabels','guidePage','losslessPng','customPaperW','customPaperH'].forEach(id=>{
+    $(id).addEventListener('input', recompute);
+  });
+  $('paperSize').addEventListener('input', () => {
+    $('customPaperRow').style.display = $('paperSize').value === 'custom' ? 'grid' : 'none';
+    recompute();
+  });
+
+  function getPaperCm(){
+    if($('paperSize').value === 'custom'){
+      return [parseFloat($('customPaperW').value)||21, parseFloat($('customPaperH').value)||29.7];
+    }
+    return $('paperSize').value.split(',').map(Number);
+  }
+
+  function layoutFor(pageW, pageH, marginCm, overlapCm, totalW, totalH){
+    const usableW = Math.max(pageW - 2*marginCm, 1);
+    const usableH = Math.max(pageH - 2*marginCm, 1);
+    const cols = Math.max(1, Math.ceil(totalW / usableW));
+    const rows = Math.max(1, Math.ceil(totalH / usableH));
+    return {cols, rows, usableW, usableH, pageW, pageH};
+  }
+
+  function computeLayout(){
+    const totalW = parseFloat($('targetW').value)||0;
+    const totalH = parseFloat($('targetH').value)||0;
+    const [pw, ph] = getPaperCm();
+    const marginCm = (parseFloat($('marginMm').value)||0)/10;
+    const overlapCm = (parseFloat($('overlapMm').value)||0)/10;
+    const orient = $('orientation').value;
+
+    let portrait = layoutFor(Math.min(pw,ph), Math.max(pw,ph), marginCm, overlapCm, totalW, totalH);
+    let landscape = layoutFor(Math.max(pw,ph), Math.min(pw,ph), marginCm, overlapCm, totalW, totalH);
+    let chosen;
+    if(orient === 'portrait') chosen = portrait;
+    else if(orient === 'landscape') chosen = landscape;
+    else chosen = (portrait.cols*portrait.rows <= landscape.cols*landscape.rows) ? portrait : landscape;
+
+    // build per-tile cm rectangles (grid, no overlap yet)
+    const tiles = [];
+    for(let r=0;r<chosen.rows;r++){
+      for(let c=0;c<chosen.cols;c++){
+        let x0 = c*chosen.usableW, x1 = Math.min((c+1)*chosen.usableW, totalW);
+        let y0 = r*chosen.usableH, y1 = Math.min((r+1)*chosen.usableH, totalH);
+        // expand by half overlap on internal edges, clamp to total bounds
+        let ex0 = c>0 ? x0 - overlapCm/2 : x0;
+        let ex1 = c<chosen.cols-1 ? x1 + overlapCm/2 : x1;
+        let ey0 = r>0 ? y0 - overlapCm/2 : y0;
+        let ey1 = r<chosen.rows-1 ? y1 + overlapCm/2 : y1;
+        ex0 = Math.max(0, ex0); ey0 = Math.max(0, ey0);
+        ex1 = Math.min(totalW, ex1); ey1 = Math.min(totalH, ey1);
+        tiles.push({row:r, col:c, x0:ex0, y0:ey0, x1:ex1, y1:ey1});
+      }
+    }
+    return {totalW, totalH, marginCm, pageW:chosen.pageW, pageH:chosen.pageH, cols:chosen.cols, rows:chosen.rows, tiles};
+  }
+
+  function recompute(){
+    if(!img) return;
+    const L = computeLayout();
+    $('statCols').textContent = L.cols;
+    $('statRows').textContent = L.rows;
+    $('statSheets').textContent = L.cols*L.rows;
+
+    const scaleX = imgW / L.totalW, scaleY = imgH / L.totalH;
+    const dpiX = scaleX*2.54, dpiY = scaleY*2.54;
+    const dpi = Math.min(dpiX, dpiY);
+    const aspectMismatch = Math.abs((imgW/imgH) - (L.totalW/L.totalH)) / (imgW/imgH) > 0.02;
+
+    const warnEl = $('dpiWarn'), warnText = $('dpiWarnText');
+    warnEl.classList.remove('bad');
+    if(aspectMismatch){
+      warnEl.classList.add('bad');
+      warnText.textContent = `Your target size's proportions don't match the image (${(imgW/imgH).toFixed(2)}:1 vs ${(L.totalW/L.totalH).toFixed(2)}:1) — the image will stretch slightly. Turn on "lock proportions" to avoid this.`;
+    } else if(dpi < 100){
+      warnText.textContent = `At this size the print resolution works out to about ${dpi.toFixed(0)} DPI — visible pixels are likely up close (fine for posters viewed from a distance).`;
+    } else if(dpi < 150){
+      warnText.textContent = `Estimated print resolution: about ${dpi.toFixed(0)} DPI — good for a wall poster viewed at normal distance.`;
+    } else {
+      warnText.textContent = `Estimated print resolution: about ${dpi.toFixed(0)} DPI — sharp, full quality, no resampling used.`;
+    }
+
+    drawPreview(L);
+  }
+
+  function drawPreview(L){
+    const canvas = $('previewCanvas');
+    const ctx = canvas.getContext('2d');
+    const cw = canvas.width, ch = canvas.height;
+    ctx.clearRect(0,0,cw,ch);
+
+    const pad = 20;
+    const availW = cw - pad*2, availH = ch - pad*2;
+    const scale = Math.min(availW/L.totalW, availH/L.totalH);
+    const drawW = L.totalW*scale, drawH = L.totalH*scale;
+    const ox = (cw-drawW)/2, oy = (ch-drawH)/2;
+
+    // image (stretched to fill target box, matching real behaviour)
+    ctx.save();
+    ctx.beginPath(); ctx.rect(ox,oy,drawW,drawH); ctx.clip();
+    ctx.drawImage(img, ox, oy, drawW, drawH);
+    ctx.restore();
+
+    // grid lines + labels
+    ctx.strokeStyle = 'rgba(124,58,237,0.85)';
+    ctx.lineWidth = 2;
+    ctx.font = '600 12px sans-serif';
+    ctx.fillStyle = '#ffffff';
+    const usableW = (L.pageW - 2*L.marginCm) * scale;
+    const usableH = (L.pageH - 2*L.marginCm) * scale;
+    for(let c=1;c<L.cols;c++){
+      const x = ox + c*usableW;
+      ctx.beginPath(); ctx.moveTo(x,oy); ctx.lineTo(x,oy+drawH); ctx.stroke();
+    }
+    for(let r=1;r<L.rows;r++){
+      const y = oy + r*usableH;
+      ctx.beginPath(); ctx.moveTo(ox,y); ctx.lineTo(ox+drawW,y); ctx.stroke();
+    }
+    ctx.strokeStyle = 'rgba(96,165,250,0.9)';
+    ctx.strokeRect(ox,oy,drawW,drawH);
+
+    for(let r=0;r<L.rows;r++){
+      for(let c=0;c<L.cols;c++){
+        const x = ox + c*usableW, y = oy + r*usableH;
+        const label = `R${r+1}·C${c+1}`;
+        const tw = ctx.measureText(label).width;
+        ctx.fillStyle = 'rgba(124,58,237,0.88)';
+        ctx.fillRect(x+4, y+4, tw+8, 16);
+        ctx.fillStyle = '#fff';
+        ctx.fillText(label, x+8, y+16);
+      }
+    }
+  }
+
+  // ---- PDF generation ----
+  $('genBtn').addEventListener('click', async () => {
+    if(!img) return;
+    const L = computeLayout();
+    const scaleX = imgW / L.totalW, scaleY = imgH / L.totalH;
+    const useCropMarks = $('cropMarks').checked;
+    const useLabels = $('pageLabels').checked;
+    const useGuide = $('guidePage').checked;
+    const lossless = $('losslessPng').checked;
+    const marginMm = L.marginCm*10;
+
+    const genBtn = $('genBtn'), progWrap = $('progressWrap'), fill = $('progressFill'), txt = $('progressTxt');
+    genBtn.disabled = true; progWrap.classList.add('show'); $('dlBtn').classList.remove('show');
+    const totalSteps = L.tiles.length + (useGuide?1:0) + 1;
+    let step = 0;
+    const bump = (label) => { step++; fill.style.width = Math.round(step/totalSteps*100)+'%'; txt.textContent = label; };
+
+    await new Promise(r=>requestAnimationFrame(r));
+
+    const { jsPDF } = window.jspdf;
+    const orientArg = L.pageW >= L.pageH ? 'l' : 'p';
+    const pdf = new jsPDF({unit:'mm', format:[L.pageW*10, L.pageH*10], orientation: orientArg});
+    let firstPageUsed = false;
+
+    if(useGuide){
+      bump('Drawing assembly guide…');
+      const gw = L.pageW*10, gh = L.pageH*10;
+      pdf.setFillColor(255,255,255); pdf.rect(0,0,gw,gh,'F');
+      const availW = gw - 20, availH = gh - 40;
+      const s = Math.min(availW/(L.totalW*10), availH/(L.totalH*10));
+      const dw = L.totalW*10*s, dh = L.totalH*10*s;
+      const gx = (gw-dw)/2, gy = 26;
+      const guideCanvas = document.createElement('canvas');
+      guideCanvas.width = 1000; guideCanvas.height = Math.round(1000*L.totalH/L.totalW);
+      const gctx = guideCanvas.getContext('2d');
+      gctx.drawImage(img,0,0,guideCanvas.width,guideCanvas.height);
+      pdf.addImage(guideCanvas.toDataURL('image/jpeg',0.9),'JPEG', gx, gy, dw, dh);
+      pdf.setDrawColor(124,58,237); pdf.setLineWidth(0.5); pdf.rect(gx,gy,dw,dh);
+      const usableWmm = (L.pageW-2*L.marginCm)*10*s, usableHmm = (L.pageH-2*L.marginCm)*10*s;
+      pdf.setDrawColor(167,139,250);
+      for(let c=1;c<L.cols;c++){ const x=gx+c*usableWmm; pdf.line(x,gy,x,gy+dh); }
+      for(let r=1;r<L.rows;r++){ const y=gy+r*usableHmm; pdf.line(gx,y,gx+dw,y); }
+      pdf.setFontSize(16); pdf.setTextColor(124,58,237);
+      pdf.text('Assembly guide', gw/2, 14, {align:'center'});
+      pdf.setFontSize(9); pdf.setTextColor(140,130,160);
+      pdf.text(`${L.totalW} x ${L.totalH} cm  ·  ${L.cols} x ${L.rows} sheets  ·  follow R/C labels`, gw/2, 20, {align:'center'});
+      firstPageUsed = true;
+    }
+
+    for(const tile of L.tiles){
+      bump(`Rendering sheet R${tile.row+1}·C${tile.col+1}…`);
+      const sx = Math.round(tile.x0*scaleX), sy = Math.round(tile.y0*scaleY);
+      const sw = Math.max(1, Math.round((tile.x1-tile.x0)*scaleX)), sh = Math.max(1, Math.round((tile.y1-tile.y0)*scaleY));
+      const tileCanvas = document.createElement('canvas');
+      tileCanvas.width = sw; tileCanvas.height = sh;
+      const tctx = tileCanvas.getContext('2d');
+      tctx.drawImage(img, sx, sy, sw, sh, 0, 0, sw, sh);
+
+      if(firstPageUsed){ pdf.addPage([L.pageW*10, L.pageH*10], orientArg); } else { firstPageUsed = true; }
+      pdf.setFillColor(255,255,255); pdf.rect(0,0,L.pageW*10,L.pageH*10,'F');
+
+      const placeX = marginMm, placeY = marginMm;
+      const placeW = (tile.x1-tile.x0)*10, placeH = (tile.y1-tile.y0)*10;
+      const dataUrl = lossless ? tileCanvas.toDataURL('image/png') : tileCanvas.toDataURL('image/jpeg',0.95);
+      pdf.addImage(dataUrl, lossless?'PNG':'JPEG', placeX, placeY, placeW, placeH);
+
+      if(useCropMarks){
+        pdf.setDrawColor(124,58,237); pdf.setLineWidth(0.35);
+        const len = 4;
+        const corners = [[placeX,placeY],[placeX+placeW,placeY],[placeX,placeY+placeH],[placeX+placeW,placeY+placeH]];
+        corners.forEach(([cx,cy])=>{
+          pdf.line(cx-len,cy,cx+len,cy);
+          pdf.line(cx,cy-len,cx,cy+len);
+        });
+      }
+      if(useLabels){
+        pdf.setFontSize(8); pdf.setTextColor(124,58,237);
+        pdf.text(`R${tile.row+1} · C${tile.col+1}`, placeX, Math.max(4, placeY-2));
+      }
+      await new Promise(r=>requestAnimationFrame(r));
+    }
+
+    bump('Finalizing PDF…');
+    const blob = pdf.output('blob');
+    window.__posterBlob = blob;
+
+    txt.textContent = `Done — ${L.cols*L.rows} sheet${L.cols*L.rows>1?'s':''} ready.`;
+    fill.style.width = '100%';
+    genBtn.disabled = false;
+    $('dlBtn').classList.add('show');
+  });
+
+  $('dlBtn').addEventListener('click', async () => {
+    if(!window.__posterBlob) return;
+    if(!downloads){ $('progressTxt').textContent = "Downloads aren't available in this view."; return; }
+    try{
+      await downloads.save({filename:'poster-tiles.pdf', data: window.__posterBlob});
+    }catch(err){
+      $('progressTxt').textContent = err && err.code === 'declined' ? 'Download cancelled.' : 'Could not save the file here.';
+    }
+  });
+
+})();
+</script>
+</body>
+</html>

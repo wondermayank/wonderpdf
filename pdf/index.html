@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>WonderPDF — Free PDF Tools, No Login</title>
+<meta name="description" content="100+ free PDF tools — merge, split, compress, convert, and secure documents in seconds. No account, no watermark, no login required.">
+<meta name="keywords" content="wonderpdf, wonderpdf, free tool, online, no signup, project wondermayank">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" id="metaTheme" content="#573AFC">
+<link rel="canonical" href="https://project.wondermayank.in/tools/pdf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='11' fill='%23573AFC'/%3E%3Cpath d='M12 8h8l5 5v13a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z' fill='%23fff'/%3E%3Cpath d='M20 8v5h5' fill='none' stroke='%23573AFC' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M14 19h8M14 23h5' stroke='%23573AFC' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="WonderPDF">
+<meta property="og:description" content="100+ free PDF tools — merge, split, compress, convert, and secure documents in seconds. No account, no watermark, no login required.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://project.wondermayank.in/tools/pdf">
+<meta property="og:image" content="https://project.wondermayank.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WonderPDF">
+<meta name="twitter:description" content="100+ free PDF tools — merge, split, compress, convert, and secure documents in seconds. No account, no watermark, no login required.">
+<meta name="twitter:image" content="https://project.wondermayank.in/og-image.png">
+<script>
+/* Theme is only ever 'light' or 'dark'. It comes from the saved choice, never from the phone or system setting. */
+(function(){var t='light';try{var s=localStorage.getItem('theme');if(s==='dark'||s==='light')t=s;}catch(e){}
+document.documentElement.setAttribute('data-theme',t);
+var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#9A7AFB':'#573AFC');})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://project.wondermayank.in/tools/pdf#collection",
+      "name": "WonderPDF — Free PDF Tools, No Login",
+      "description": "100+ free PDF tools — merge, split, compress, convert, and secure documents in seconds. No account, no watermark, no login required.",
+      "url": "https://project.wondermayank.in/tools/pdf"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://project.wondermayank.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://project.wondermayank.in/tools"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WonderPDF — PDF Tools",
+          "item": "https://project.wondermayank.in/tools/pdf"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Pages Per Sheet",
+          "url": "https://project.wondermayank.in/tools/pdf/pageper.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poster Splitter",
+          "url": "https://project.wondermayank.in/tools/pdf/poster-splitter.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+<noscript><style>#loader{display:none}</style></noscript>
+<style>
+/* =========================================================
+   TOKENS (clay system, light + dark, fixed: never follows the system)
+========================================================= */
+:root{
+  color-scheme:light;
+  --canvas:#F4F1FC;--canvas-deep:#ECE6FB;--surface:#FAF8FE;
+  --ink:#2B2640;--body-c:#5C5575;--muted:#8B84A0;
+  --hairline:rgba(43,38,64,.08);--hairline-strong:rgba(43,38,64,.16);
+  --primary:#573AFC;--primary-active:#4527E0;--primary-soft:#E4DEFF;--on-primary:#ffffff;
+  --success:#22c55e;--warning:#f59e0b;--error:#dc2626;
+  --clay-light:rgba(255,255,255,.9);--clay-dark:rgba(120,108,180,.5);--scrim:rgba(26,23,48,.55);
+  --radius-card:28px;--radius-lg:24px;--radius-md:20px;--radius-sm:16px;--radius-pill:999px;
+  --font:'Inter',system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --canvas:#1A1730;--canvas-deep:#15122A;--surface:#221D3C;
+  --ink:#F1EEFB;--body-c:#C7C0E0;--muted:#8E86AC;
+  --hairline:rgba(255,255,255,.08);--hairline-strong:rgba(255,255,255,.16);
+  --primary:#9A7AFB;--primary-active:#B196FB;--primary-soft:#2E2650;--on-primary:#1A1730;
+  --clay-light:rgba(255,255,255,.05);--clay-dark:rgba(0,0,0,.55);
+}
+:root{
+  --e-sm:4px 4px 10px var(--clay-dark),-4px -4px 10px var(--clay-light);
+  --e-md:6px 6px 14px var(--clay-dark),-6px -6px 14px var(--clay-light);
+  --e-lg:10px 10px 24px var(--clay-dark),-10px -10px 24px var(--clay-light);
+  --e-pressed:inset 4px 4px 10px var(--clay-dark),inset -4px -4px 10px var(--clay-light);
+  --ease-out:cubic-bezier(.2,.8,.2,1);
+}
+:root{--purple:#D9CCFF;--purple-ink:#3E2A9E;--blue:#C7DDFF;--blue-ink:#1F4FA3;--green:#C6F0D3;--green-ink:#1B6B3A;--red:#FFCFCF;--red-ink:#A12626;--yellow:#FFF0A8;--yellow-ink:#7A5C00;--pink:#FFCFE6;--pink-ink:#9E2A68;--orange:#FFD9B8;--orange-ink:#A34A0B;--teal:#BDF0EA;--teal-ink:#0F6A63;--lime:#E0F5A8;--lime-ink:#4D6B0A;--cyan:#BDEBFF;--cyan-ink:#0B6180;--sbc:var(--primary)}
+[data-theme="dark"]{--purple:#3B2F75;--purple-ink:#E3DAFF;--blue:#26427A;--blue-ink:#D6E6FF;--green:#1F5A36;--green-ink:#D3F6DF;--red:#7A2A2A;--red-ink:#FFDADA;--yellow:#6B5A1A;--yellow-ink:#FFF2B8;--pink:#7A2F58;--pink-ink:#FFDAEE;--orange:#7A4220;--orange-ink:#FFE2CB;--teal:#1D5A56;--teal-ink:#CCF6F1;--lime:#4A5E1E;--lime-ink:#E8F8BE;--cyan:#1C5670;--cyan-ink:#CDF1FF}
+
+/* =========================================================
+   BASE
+========================================================= */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+html,body{margin:0;padding:0;min-height:100%}
+body{font-family:var(--font);background:var(--canvas);color:var(--body-c);-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .3s ease,color .3s ease}
+a{text-decoration:none;color:inherit}
+button{font-family:var(--font);border:none;background:none;cursor:pointer;color:inherit}
+h1,h2,h3,h4,p{margin:0}
+svg{flex-shrink:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+@media(max-width:640px){.wrap{padding:0 20px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+::-webkit-scrollbar{width:12px;height:12px}::-webkit-scrollbar-track{background:var(--canvas-deep)}
+::-webkit-scrollbar-thumb{background:var(--sbc);border:3px solid var(--canvas-deep);border-radius:99px;min-height:48px}
+::-webkit-scrollbar-thumb:hover{background:var(--primary-active)}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-width:thin;scrollbar-color:var(--sbc) transparent}}
+
+/* =========================================================
+   LOADER (PDF tools style: a tiny tool window that merges, scans and compresses pages)
+========================================================= */
+#loader{position:fixed;inset:0;z-index:9999;background:var(--canvas);display:flex;align-items:center;justify-content:center;padding:20px;transition:opacity .4s ease,visibility .4s ease}
+#loader.hide{opacity:0;visibility:hidden}
+.ld-win{width:min(380px,100%);border-radius:var(--radius-card);background:var(--surface);box-shadow:var(--e-lg);overflow:hidden}
+.ld-bar{display:flex;align-items:center;gap:7px;height:44px;padding:0 18px;background:var(--canvas-deep);border-bottom:1px solid var(--hairline)}
+.ld-bar i{width:10px;height:10px;border-radius:50%;background:var(--red-ink);opacity:.8}
+.ld-bar i:nth-child(2){background:var(--yellow-ink)}
+.ld-bar i:nth-child(3){background:var(--green-ink)}
+.ld-bar span{margin-left:8px;font-size:12px;font-weight:600;letter-spacing:.4px;color:var(--muted)}
+.ld-body{padding:26px 26px 28px;text-align:center}
+.ld-docs{position:relative;width:120px;height:112px;margin:0 auto 18px}
+.ld-page{position:absolute;left:50%;top:6px;width:68px;height:88px;margin-left:-34px;border-radius:10px 18px 10px 10px;background:var(--canvas);box-shadow:var(--e-sm);overflow:hidden;transform-origin:50% 100%;animation:ldFan 2.4s var(--ease-out) infinite}
+.ld-page.p1{--r:-14deg;--x:-22px}
+.ld-page.p2{--r:14deg;--x:22px}
+.ld-page.p3{--r:0deg;--x:0px;z-index:2;background:var(--surface);animation-name:ldFront}
+.ld-page::before{content:"";position:absolute;top:0;right:0;width:18px;height:18px;border-radius:0 18px 0 8px;background:linear-gradient(225deg,var(--surface) 50%,var(--hairline-strong) 50%)}
+.ld-page.p3::before{background:linear-gradient(225deg,var(--canvas) 50%,var(--hairline-strong) 50%)}
+.ld-tag{position:absolute;left:8px;bottom:8px;padding:3px 7px;border-radius:7px;background:var(--red);color:var(--red-ink);font-size:10px;font-weight:700;letter-spacing:.6px}
+.ld-lines{position:absolute;left:9px;right:9px;top:26px;display:grid;gap:7px}
+.ld-lines i{display:block;height:4px;border-radius:4px;background:var(--hairline-strong)}
+.ld-lines i:nth-child(2){width:80%}.ld-lines i:nth-child(3){width:60%}
+.ld-scan{position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(180deg,transparent,var(--primary-soft) 70%,var(--primary));opacity:.9;animation:ldScan 1.6s ease-in-out infinite}
+@keyframes ldFan{0%,100%{transform:translateX(0) rotate(0)}45%,65%{transform:translateX(var(--x)) rotate(var(--r))}}
+@keyframes ldFront{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes ldScan{0%{transform:translateY(-22px)}100%{transform:translateY(88px)}}
+.ld-name{font-size:26px;font-weight:700;letter-spacing:-.4px;color:var(--ink)}
+.ld-name span{color:var(--primary)}
+.ld-tools{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.ld-tools span{padding:7px 13px;border-radius:var(--radius-pill);background:var(--canvas);box-shadow:var(--e-sm);font-size:12px;font-weight:600;color:var(--muted);animation:ldChip 2.4s ease-in-out infinite}
+.ld-tools span:nth-child(2){animation-delay:.6s}.ld-tools span:nth-child(3){animation-delay:1.2s}.ld-tools span:nth-child(4){animation-delay:1.8s}
+@keyframes ldChip{0%,22%,100%{background:var(--canvas);color:var(--muted)}6%,16%{background:var(--primary-soft);color:var(--primary)}}
+.ld-prog{height:12px;border-radius:99px;background:var(--canvas-deep);box-shadow:var(--e-pressed);overflow:hidden}
+.ld-prog i{display:block;width:6%;height:100%;border-radius:99px;background:var(--primary);animation:ldFill 2.2s var(--ease-out) forwards;transition:width .25s ease}
+#loader.full .ld-prog i{animation:none;width:100%}
+@keyframes ldFill{to{width:90%}}
+.ld-note{margin-top:14px;font-size:13px;color:var(--muted)}
+
+/* =========================================================
+   HEADER
+========================================================= */
+.nav{position:sticky;top:0;z-index:50;background:var(--canvas);border-bottom:1px solid var(--hairline);backdrop-filter:blur(16px) saturate(160%);transition:transform .35s var(--ease-out)}
+.nav.up{transform:translateY(-100%)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:var(--ink)}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{color:var(--ink);font-size:17px;font-weight:700;letter-spacing:-.2px}
+.brand-accent{color:var(--primary)}
+.brand-by{color:var(--muted);font-size:11.5px;font-weight:400;letter-spacing:.1px}
+.brand-mark{width:36px;height:36px;display:flex;align-items:center;justify-content:center}
+.brand-mark svg{width:34px;height:34px}
+.nav-right{display:flex;align-items:center;gap:12px}
+.nav-icons{display:flex;align-items:center;gap:inherit}
+.nav-request,.theme-btn,.ham-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:var(--e-sm);transition:transform .2s ease,color .2s ease}
+.nav-request:hover,.theme-btn:hover,.ham-btn:hover{color:var(--primary);transform:translateY(-2px)}
+.nav-request:active,.theme-btn:active,.ham-btn:active{transform:scale(.92)}
+.nav-request svg{width:17px;height:17px}
+.theme-btn{position:relative;overflow:hidden}
+.theme-btn svg{position:absolute;inset:0;margin:auto;width:18px;height:18px;transition:transform .55s var(--ease-out),opacity .3s ease}
+#themeIconSun{opacity:1;transform:rotate(0) scale(1)}
+#themeIconMoon{opacity:0;transform:rotate(-90deg) scale(.3)}
+[data-theme="dark"] #themeIconSun{opacity:0;transform:rotate(90deg) scale(.3)}
+[data-theme="dark"] #themeIconMoon{opacity:1;transform:rotate(0) scale(1)}
+.ham-icon path{transform-box:fill-box;transform-origin:center;transition:transform .25s ease,opacity .2s ease}
+.ham-btn[aria-expanded="true"] .ham-top{transform:translateY(6px) rotate(45deg)}
+.ham-btn[aria-expanded="true"] .ham-mid{opacity:0;transform:scaleX(0)}
+.ham-btn[aria-expanded="true"] .ham-bot{transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:flex;flex-direction:column;position:fixed;top:76px;left:0;right:0;z-index:49;background:var(--canvas);border-bottom:1px solid var(--hairline);padding:0 20px;max-height:0;overflow:hidden;transition:max-height .25s ease,padding .25s ease}
+.mobile-menu.open{max-height:80vh;overflow-y:auto;padding:8px 20px 20px}
+.mobile-menu a{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600;color:var(--ink);padding:14px 4px;border-bottom:1px solid var(--hairline)}
+.mobile-menu a svg{width:19px;height:19px;fill:none;stroke:var(--primary);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mobile-menu a:hover{color:var(--primary)}
+.mobile-menu a:last-child{border-bottom:none}
+@media(min-width:1100px){.mobile-menu{left:auto;right:20px;width:280px;border:1px solid var(--hairline);border-radius:var(--radius-card);box-shadow:var(--e-lg)}
+.mobile-menu:not(.open){border-color:transparent;box-shadow:none}}
+@media(max-width:640px){.nav .wrap{height:68px}.nav-right{gap:8px}.mobile-menu{top:68px}.brand-by{display:none}.nav-home{display:none}}
+@media(max-width:520px){.brand-text{display:none}}
+@media(max-width:400px){.nav .wrap{padding:0 14px}.nav-right{gap:6px}.theme-btn,.nav-request,.ham-btn{width:36px;height:36px}}
+html.theme-swap *{transition:none!important}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}::view-transition-new(root){z-index:2}
+
+/* =========================================================
+   BUTTONS, CHIPS, BADGES, CARDS
+========================================================= */
+.btn{min-height:46px;padding:0 24px;border-radius:var(--radius-pill);display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-primary{background:var(--primary);color:var(--on-primary);box-shadow:var(--e-md)}
+.btn-primary:hover{background:var(--primary-active);transform:translateY(-3px)}
+.btn-primary:active{transform:scale(.95);background:var(--primary-active)}
+.btn-secondary{background:var(--surface);color:var(--ink);box-shadow:var(--e-md)}
+.btn-secondary:hover{color:var(--primary);transform:translateY(-3px)}
+.btn-secondary:active{transform:scale(.95)}
+.btn-lg{min-height:56px;padding:0 34px;font-size:16px;font-weight:700}
+.chip-row{display:flex;flex-wrap:wrap;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 16px;border-radius:var(--radius-pill);background:var(--surface);color:var(--ink);font-size:13px;font-weight:600;box-shadow:var(--e-sm);transition:transform .2s ease,color .2s ease}
+.chip:hover,.chip:focus-visible{transform:translateY(-2px);color:var(--primary)}
+.chip:active{transform:scale(.95)}
+.chip svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:var(--radius-pill);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.card{background:var(--surface);border-radius:var(--radius-lg);padding:26px 24px;box-shadow:8px 8px 20px var(--clay-dark),-8px -8px 20px var(--clay-light)}
+.card h3{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.card p{font-size:14.5px;line-height:1.6;color:var(--body-c)}
+.card-ico{width:auto;height:auto;margin-bottom:12px;color:var(--primary)}
+.card-ico svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.stat b{display:block;font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.2px;color:var(--primary)}
+.stat span{display:block;margin-top:6px;font-size:14px;color:var(--body-c)}
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+.sec{padding:80px 0}
+.sec-alt{background:var(--canvas-deep)}
+.sec-head{max-width:680px;margin:0 auto 40px;text-align:center}
+.sec-kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--primary);background:var(--primary-soft);padding:6px 14px;border-radius:var(--radius-pill);margin-bottom:14px}
+.sec-head h2{font-size:clamp(26px,4vw,38px);line-height:1.15;font-weight:700;letter-spacing:-.5px;color:var(--ink);margin-bottom:12px}
+.sec-head h2 .accent{color:var(--primary)}
+.sec-head p{font-size:16.5px;line-height:1.65;color:var(--body-c)}
+.sec-tight{padding:56px 0}
+
+/* =========================================================
+   HERO (PDF tools style)
+========================================================= */
+.hero{position:relative;padding:72px 0 64px;text-align:center}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}
+.blob-1{width:340px;height:340px;background:var(--primary-soft);top:-110px;left:-120px}
+.blob-2{width:260px;height:260px;background:var(--orange);bottom:-90px;right:-80px}
+[data-theme="dark"] .blob{opacity:.15}
+.hero .wrap{position:relative;z-index:5}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:var(--radius-pill);background:var(--primary-soft);color:var(--primary);font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase}
+.hero-dot{width:7px;height:7px;border-radius:50%;background:var(--primary)}
+.hero h1{margin:20px auto 0;max-width:820px;font-size:clamp(34px,6vw,56px);line-height:1.07;font-weight:700;letter-spacing:-.28px;color:var(--ink)}
+.hero h1 .accent{color:var(--primary)}
+.hero-sub{margin:18px auto 0;max-width:620px;font-size:18px;line-height:1.55;color:var(--body-c)}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:13.5px;font-weight:600;color:var(--body-c)}
+.hero-trust span{display:inline-flex;align-items:center;gap:8px}
+.hero-trust svg{width:18px;height:18px;fill:none;stroke:var(--primary);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pop-row{margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.pop-row .chip-row{justify-content:center}
+.pop-label{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+/* floating file tiles, wide screens only */
+.hf{position:absolute;display:none;width:62px;height:72px;border-radius:14px 24px 14px 14px;background:var(--c);color:var(--k);place-items:end center;padding-bottom:10px;font-size:12px;font-weight:700;text-transform:uppercase;box-shadow:var(--e-md);transform:rotate(var(--r));animation:hfloat 6s ease-in-out infinite}
+.hf::before{content:"";position:absolute;top:0;right:0;width:22px;height:22px;border-radius:0 24px 0 10px;background:linear-gradient(225deg,var(--canvas) 50%,color-mix(in srgb,var(--k) 28%,transparent) 50%)}
+.hf1{left:2%;top:24px;--r:-9deg}
+.hf2{left:9%;top:210px;--r:7deg;animation-delay:-2s}
+.hf3{right:2%;top:36px;--r:8deg;animation-delay:-1s}
+.hf4{right:10%;top:226px;--r:-6deg;animation-delay:-3s}
+@keyframes hfloat{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-12px) rotate(var(--r))}}
+@media(min-width:1100px){.hf{display:grid}}
+
+/* pill search */
+.search-box{position:relative;max-width:680px;margin:30px auto 0;text-align:left}
+.pill-search{display:flex;align-items:center;gap:10px;min-height:64px;padding:8px 8px 8px 22px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);border:1.5px solid transparent;transition:border-color .2s,box-shadow .2s}
+.pill-search:focus-within{border-color:var(--primary);box-shadow:var(--e-pressed),0 0 0 4px var(--primary-soft)}
+.pill-search>svg{width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pill-search input{flex:1;min-width:0;height:46px;background:none;border:0;outline:0;font-family:var(--font);font-size:16px;color:var(--ink)}
+.pill-search input::-webkit-search-cancel-button{display:none}
+.pill-search input::placeholder{color:var(--muted);font-weight:300}
+.pill-search .clr{display:none;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:var(--surface);color:var(--ink);box-shadow:var(--e-sm);flex:none}
+.pill-search .clr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.pill-search.has .clr{display:inline-flex}
+.pill-search .clr:active{transform:scale(.9)}
+.kb{flex:none;padding:4px 9px;border-radius:9px;background:var(--surface);box-shadow:var(--e-sm);font-family:var(--font);font-size:11.5px;font-weight:600;color:var(--muted)}
+.pill-search .go{flex:none;min-height:48px;padding:0 24px;border-radius:var(--radius-pill);background:var(--primary);color:var(--on-primary);font-size:15px;font-weight:600;box-shadow:var(--e-sm);transition:transform .2s,background .2s}
+.pill-search .go:hover{background:var(--primary-active);transform:translateY(-2px)}
+.pill-search .go:active{transform:scale(.95)}
+@media(max-width:640px){.kb{display:none}.pill-search{padding-left:16px}.pill-search .go{padding:0 18px}}
+.s-res{position:absolute;left:0;right:0;top:calc(100% + 12px);z-index:30;max-height:380px;overflow-y:auto;padding:8px;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-lg);display:none}
+.s-res.open{display:block}
+.s-item{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 12px;border-radius:var(--radius-sm);color:var(--ink)}
+.s-item:hover,.s-item[aria-selected="true"]{background:var(--primary-soft);color:var(--primary)}
+.s-ico{flex:none;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:var(--k)}
+.s-ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s-txt{flex:1;min-width:0;display:flex;flex-direction:column}
+.s-txt b{font-size:14px;font-weight:700}
+.s-txt small{font-size:12px;color:var(--body-c)}
+.s-desc{flex:none;max-width:42%;font-size:12px;color:var(--body-c);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:640px){.s-desc{display:none}}
+.s-none{display:flex;flex-direction:column;align-items:center;gap:8px;padding:28px 16px;text-align:center;font-size:14px;color:var(--body-c)}
+.s-none .ds-ico{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);box-shadow:var(--e-sm)}
+.s-none svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s-none b{color:var(--ink);font-size:16px}
+
+/* =========================================================
+   STATS
+========================================================= */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.stats .card{padding:24px 14px;text-align:center}
+@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr);gap:14px}.stats>:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* =========================================================
+   TOOL CATEGORIES
+========================================================= */
+.cat-head{display:flex;align-items:center;gap:18px;margin-bottom:32px}
+.cat-ico{flex:none;width:64px;height:64px;border-radius:22px;display:grid;place-items:center;background:var(--c);color:var(--k);box-shadow:var(--e-md)}
+.cat-ico svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cat-head h2{font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:-.4px;line-height:1.15;color:var(--ink)}
+.cat-head p{margin-top:4px;font-size:15px;line-height:1.5;color:var(--body-c)}
+.cat-count{margin-left:auto;flex:none;background:var(--c);color:var(--k)}
+@media(max-width:560px){.cat-count{display:none}.cat-ico{width:52px;height:52px;border-radius:18px}.cat-head{gap:14px}}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+@media(max-width:560px){.tgrid{grid-template-columns:1fr}}
+.tcard{display:flex;align-items:center;gap:14px;min-height:76px;padding:14px 16px;border-radius:var(--radius-md);background:var(--surface);box-shadow:var(--e-sm);transition:transform .2s var(--ease-out),box-shadow .2s ease}
+.tcard:hover,.tcard:focus-visible{transform:translateY(-3px);box-shadow:var(--e-md)}
+.tcard:active{transform:scale(.97)}
+.ti{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:var(--k)}
+.ti svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tt b{font-size:14.5px;font-weight:700;line-height:1.3;color:var(--ink)}
+.tt small{font-size:12.5px;line-height:1.4;color:var(--body-c);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chev{width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease,stroke .2s ease}
+.tcard:hover .chev,.tcard:focus-visible .chev{stroke:var(--primary);transform:translateX(3px)}
+.sr{opacity:0;transform:translateY(18px);transition:opacity .45s var(--ease-out),transform .45s var(--ease-out),box-shadow .2s ease}
+.sr.in{opacity:1;transform:none}
+.sr.in.tcard:hover,.sr.in.tcard:focus-visible{transform:translateY(-3px)}
+.sr.in.tcard:active{transform:scale(.97)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.why{grid-template-columns:1fr;gap:16px}}
+
+
+/* =========================================================
+   PER-CATEGORY TOOL CARD STYLES (each category has its own look and motion)
+========================================================= */
+@media(min-width:561px){.tgrid.w280{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.tgrid.w230{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.tgrid.w270{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}}
+/* shared folded-corner file tile (from the design file showcase) */
+.fx{position:relative;flex:none;width:52px;height:60px;border-radius:12px 20px 12px 12px;background:var(--c);color:var(--k);display:grid;place-items:end center;padding-bottom:8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+.fx::before{content:"";position:absolute;top:0;right:0;width:18px;height:18px;border-radius:0 20px 0 8px;background:linear-gradient(225deg,var(--surface) 50%,color-mix(in srgb,var(--k) 28%,transparent) 50%)}
+
+/* 1. Organize: stacked pages that fan out */
+.t-organize{position:relative;isolation:isolate;padding:0;background:none;box-shadow:none}
+.t-organize .face{position:relative;z-index:1;display:flex;align-items:center;gap:14px;width:100%;min-height:76px;padding:14px 16px;border-radius:var(--radius-md);background:var(--surface);box-shadow:var(--e-sm)}
+.t-organize::before,.t-organize::after{content:"";position:absolute;inset:0;z-index:0;border-radius:var(--radius-md);background:var(--c);box-shadow:var(--e-sm);transition:transform .35s var(--ease-out)}
+.t-organize::before{opacity:.55;transform:translateY(7px) scale(.93)}
+.t-organize::after{opacity:.85;transform:translateY(3px) scale(.97)}
+.t-organize:hover,.t-organize:focus-visible{box-shadow:none}
+.t-organize:hover::before,.t-organize:focus-visible::before{transform:translate(-5px,-7px) rotate(-4deg)}
+.t-organize:hover::after,.t-organize:focus-visible::after{transform:translate(5px,-4px) rotate(3deg)}
+.t-organize .ti{transition:transform .3s var(--ease-out)}
+.t-organize:hover .ti{transform:rotate(-8deg) scale(1.08)}
+
+/* 2. Convert to PDF: file showcase tile with a converting bar and download button */
+.t-to-pdf{position:relative;gap:16px;padding:16px;border-radius:22px;overflow:hidden}
+.t-to-pdf .bar{display:block;height:6px;margin-top:8px;border-radius:99px;background:var(--canvas-deep);box-shadow:var(--e-pressed);overflow:hidden}
+.t-to-pdf .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--k);transition:width .7s var(--ease-out)}
+.t-to-pdf:hover .bar i,.t-to-pdf:focus-visible .bar i{width:100%}
+.dl{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);opacity:0;transform:scale(.6);transition:.25s var(--ease-out)}
+.dl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.t-to-pdf:hover .dl,.t-to-pdf:focus-visible .dl{opacity:1;transform:none}
+@media(hover:none){.dl{opacity:1;transform:none}}
+.t-to-pdf:hover .fx{animation:fxPop .5s var(--ease-out)}
+@keyframes fxPop{40%{transform:translateY(-6px) rotate(-5deg)}}
+
+/* 3. Convert from PDF: PDF tile, moving arrow, target format tile */
+.t-from-pdf{flex-direction:column;align-items:flex-start;gap:12px;padding:16px 18px}
+.ff{display:flex;align-items:center;gap:10px}
+.ff .fx{width:42px;height:48px;border-radius:10px 16px 10px 10px;padding-bottom:6px;font-size:10px;transition:transform .3s var(--ease-out)}
+.ff .fx::before{width:14px;height:14px;border-radius:0 16px 0 6px}
+.arw{width:32px;height:20px;fill:none;stroke:var(--k);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 4;animation:dash 1s linear infinite paused}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.t-from-pdf:hover .arw,.t-from-pdf:focus-visible .arw{animation-play-state:running}
+.t-from-pdf:hover .ff .pdf{transform:translateX(-4px)}
+.t-from-pdf:hover .ff .to{transform:translateX(4px) scale(1.12) rotate(4deg)}
+
+/* 4. Security: lock that opens, pulse ring and a shine pass */
+.t-security{position:relative;overflow:hidden}
+.t-security .shield{position:relative;flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--k)}
+.t-security .shield svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.t-security .ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--k);opacity:0}
+.t-security:hover .ring,.t-security:focus-visible .ring{animation:ring 1.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.8);opacity:0}}
+.t-security::after{content:"";position:absolute;top:0;bottom:0;left:-50%;width:35%;background:linear-gradient(100deg,transparent,color-mix(in srgb,var(--k) 16%,transparent),transparent);transform:skewX(-18deg);transition:left .7s ease;pointer-events:none}
+.t-security:hover::after,.t-security:focus-visible::after{left:130%}
+.shk{transform-box:fill-box;transform-origin:right bottom;transition:transform .3s var(--ease-out)}
+.t-security:hover .shk,.t-security:focus-visible .shk{transform:translateY(-2px) rotate(-22deg)}
+
+/* 5. Optimize: size meter that shrinks */
+.t-optimize{display:grid;grid-template-columns:auto 1fr;gap:12px 14px;align-items:center}
+.t-optimize .sz{grid-column:1/-1;position:relative;height:8px;border-radius:99px;background:var(--canvas-deep);box-shadow:var(--e-pressed);overflow:hidden}
+.t-optimize .sz i{position:absolute;left:0;top:0;bottom:0;width:92%;border-radius:99px;background:var(--k);opacity:.4;transition:width .8s var(--ease-out),opacity .3s ease}
+.t-optimize:hover .sz i,.t-optimize:focus-visible .sz i{width:34%;opacity:1}
+.t-optimize .ti svg{transition:transform .4s var(--ease-out)}
+.t-optimize:hover .ti svg,.t-optimize:focus-visible .ti svg{transform:scale(.78)}
+
+/* 6. Edit: pill with a wiggling tool and an ink underline */
+.t-edit{border-radius:var(--radius-pill);padding:10px 24px 10px 10px;min-height:68px}
+.t-edit .ti{border-radius:50%}
+.t-edit:hover .ti svg,.t-edit:focus-visible .ti svg{animation:wiggle .6s ease-in-out}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-16deg)}75%{transform:rotate(14deg)}}
+.t-edit .tt b{position:relative;align-self:flex-start}
+.t-edit .tt b::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;border-radius:2px;background:var(--k);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease-out)}
+.t-edit:hover .tt b::after,.t-edit:focus-visible .tt b::after{transform:scaleX(1)}
+
+/* 7. Advanced: orbiting border, code path and a spinning tool */
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+.t-advanced{position:relative}
+.t-advanced::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang),transparent 0 62%,var(--k) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.4;animation:orbit 4s linear infinite paused;pointer-events:none}
+.t-advanced:hover::before,.t-advanced:focus-visible::before{opacity:1;animation-play-state:running;animation-duration:1.8s}
+@keyframes orbit{to{--ang:360deg}}
+.t-advanced .ti svg{transition:transform .6s var(--ease-out)}
+.t-advanced:hover .ti svg,.t-advanced:focus-visible .ti svg{transform:rotate(180deg)}
+.t-advanced code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--k);margin-top:2px}
+.t-advanced .caret{display:inline-block;width:6px;height:12px;margin-left:2px;vertical-align:-2px;background:var(--k);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* section header icons, each with its own idle motion */
+#cat-organize .cat-ico svg{animation:catBob 3s ease-in-out infinite}
+#cat-to-pdf .cat-ico svg{animation:catSpin 8s linear infinite}
+#cat-from-pdf .cat-ico svg{animation:catUp 2.4s ease-in-out infinite}
+#cat-security .cat-ico svg{animation:catShake 3.4s ease-in-out infinite}
+#cat-optimize .cat-ico svg{animation:catPulse 2s ease-in-out infinite}
+#cat-edit .cat-ico svg{animation:wiggle 2.8s ease-in-out infinite}
+#cat-advanced .cat-ico svg{animation:catSpin 10s linear infinite reverse}
+@keyframes catBob{50%{transform:translateY(-4px)}}
+@keyframes catSpin{to{transform:rotate(360deg)}}
+@keyframes catUp{50%{transform:translateY(-5px)}}
+@keyframes catShake{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-10deg)}94%{transform:rotate(9deg)}98%{transform:rotate(-5deg)}}
+@keyframes catPulse{50%{transform:scale(1.18)}}
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+.to-top{position:fixed;z-index:149;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:var(--surface);color:var(--ink);box-shadow:var(--e-sm);opacity:0;visibility:hidden;transform:translateY(16px) scale(.8);transition:opacity .3s ease,transform .4s cubic-bezier(.34,1.56,.64,1),visibility .3s,color .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:active{transform:scale(.88)}
+.to-top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(hover:hover) and (pointer:fine){.to-top.show:hover{color:var(--primary);transform:translateY(-3px)}}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .sr{opacity:1;transform:none}
+  .ld-prog i{width:70%}
+}
+</style>
+<style id="wmf-css">footer.wmf{--f-surface:#FAF8FE;--f-canvas:#F4F1FC;--f-ink:#2B2640;--f-body:#5C5575;--f-muted:#8B84A0;--f-hair:rgba(43,38,64,.08);--f-primary:#573AFC;display:block;position:relative;float:none;clear:both;width:auto;max-width:none;margin:0;padding:64px 0 0;text-align:left;background:var(--f-surface);border:0;border-top:1px solid var(--f-hair);border-radius:0;overflow:visible;color:var(--f-muted);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:normal;text-transform:none}
+[data-theme="dark"] footer.wmf{--f-surface:#221D3C;--f-canvas:#1A1730;--f-ink:#F1EEFB;--f-body:#C7C0E0;--f-muted:#8E86AC;--f-hair:rgba(255,255,255,.08);--f-primary:#9A7AFB}
+footer.wmf,footer.wmf *,footer.wmf *::before,footer.wmf *::after{box-sizing:border-box}
+footer.wmf .wmf-wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+footer.wmf .wmf-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px 48px;padding:0 0 48px;margin:0}
+footer.wmf a{text-decoration:none;background:none;box-shadow:none}
+footer.wmf .wmf-brand{display:inline-flex;align-items:center;gap:12px;color:var(--f-ink)}
+footer.wmf .wmf-mark{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:none;box-shadow:none}
+footer.wmf .wmf-mark img{width:36px;height:36px;display:block;max-width:none}
+footer.wmf .wmf-brand-text{display:flex;flex-direction:column;line-height:1.2}
+footer.wmf .wmf-brand-name{color:var(--f-ink);font-size:20px;font-weight:700}
+footer.wmf .wmf-accent{color:var(--f-primary)}
+footer.wmf .wmf-brand-by{color:var(--f-muted);font-size:13px;font-weight:400}
+footer.wmf .wmf-desc{margin:16px 0 0;max-width:300px;color:var(--f-muted);font-size:14px;font-weight:300;line-height:1.55}
+footer.wmf .wmf-mascot{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:8px 14px 8px 8px;border:1px solid var(--f-hair);border-radius:18px;background:var(--f-canvas);color:var(--f-ink);transition:transform .2s ease,border-color .2s ease}
+footer.wmf .wmf-mascot:hover,footer.wmf .wmf-mascot:focus-visible{border-color:var(--f-primary);transform:translateY(-2px)}
+footer.wmf .wmf-mascot img{width:72px;height:auto;aspect-ratio:16/9;border-radius:10px;display:block;object-fit:cover;max-width:none}
+footer.wmf .wmf-mascot span{display:flex;flex-direction:column;line-height:1.25}
+footer.wmf .wmf-mascot b{font-size:14px;font-weight:700;color:var(--f-ink)}
+footer.wmf .wmf-mascot small{font-size:12px;color:var(--f-muted)}
+footer.wmf .wmf-social{display:flex;flex-direction:column;gap:14px;margin-top:24px}
+footer.wmf .wmf-social-label{margin-bottom:6px;color:var(--f-muted);font-size:12px;line-height:1.3}
+footer.wmf .wmf-social-row{display:flex;flex-wrap:wrap;gap:8px}
+footer.wmf .wmf-social-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--f-hair);background:var(--f-canvas);color:var(--f-ink);transition:transform .2s ease,color .2s ease,border-color .2s ease}
+footer.wmf .wmf-social-btn:hover,footer.wmf .wmf-social-btn:focus-visible{color:var(--f-primary);border-color:var(--f-primary);transform:translateY(-2px)}
+footer.wmf .wmf-social-btn:active{transform:scale(.95)}
+footer.wmf .wmf-social-btn svg{width:24px;height:24px;display:block}
+footer.wmf .wmf-title{margin:0 0 12px;padding:0;color:var(--f-ink);font-family:inherit;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:normal;text-transform:none}
+footer.wmf .wmf-links{list-style:none;margin:0;padding:0}
+footer.wmf .wmf-links li{margin:0;padding:0;list-style:none}
+footer.wmf .wmf-links a,footer.wmf .wmf-legal a{display:inline-flex;align-items:center;min-height:44px;color:var(--f-body);font-size:15px;font-weight:400;line-height:1.4;transition:color .2s ease}
+footer.wmf .wmf-links a:hover,footer.wmf .wmf-links a:focus-visible,footer.wmf .wmf-legal a:hover,footer.wmf .wmf-legal a:focus-visible{color:var(--f-primary)}
+footer.wmf .wmf-bottom{border-top:1px solid var(--f-hair)}
+footer.wmf .wmf-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+footer.wmf .wmf-copy{color:var(--f-muted);font-size:14px;line-height:1.43;letter-spacing:-.1px}
+footer.wmf .wmf-legal{display:flex;flex-wrap:wrap;gap:0 28px;margin-right:64px}
+@media(max-width:900px){footer.wmf .wmf-grid{grid-template-columns:repeat(3,1fr)}
+footer.wmf .wmf-brand-col{grid-column:1 / -1}
+}
+@media(max-width:640px){footer.wmf{padding-top:48px}
+footer.wmf .wmf-wrap{padding:0 20px}
+footer.wmf .wmf-grid{grid-template-columns:1fr;gap:28px;padding-bottom:32px}
+footer.wmf .wmf-bottom-inner{flex-direction:column;align-items:flex-start}
+footer.wmf .wmf-legal{margin-right:0}
+}</style>
+</head>
+<body>
+
+<!-- ============ LOADER (PDF tools style) ============ -->
+<div id="loader" role="status" aria-live="polite" aria-label="Loading WonderPDF">
+  <div class="ld-win">
+    <div class="ld-bar" aria-hidden="true"><i></i><i></i><i></i><span>wonderpdf</span></div>
+    <div class="ld-body">
+      <div class="ld-docs" aria-hidden="true">
+        <div class="ld-page p1"><div class="ld-lines"><i></i><i></i><i></i></div></div>
+        <div class="ld-page p2"><div class="ld-lines"><i></i><i></i><i></i></div></div>
+        <div class="ld-page p3">
+          <div class="ld-lines"><i></i><i></i><i></i></div>
+          <span class="ld-tag">PDF</span>
+          <div class="ld-scan"></div>
+        </div>
+      </div>
+      <div class="ld-name">Wonder<span>PDF</span></div>
+      <div class="ld-tools" aria-hidden="true"><span>Merge</span><span>Split</span><span>Compress</span><span>Convert</span></div>
+      <div class="ld-prog" aria-hidden="true"><i></i></div>
+      <p class="ld-note">Getting your PDF tools ready</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="nav">
+<div class="wrap">
+<a aria-label="WonderPDF by wondermayank, home" class="brand" href="#top">
+<span class="brand-mark">
+<svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="var(--primary)"/><path d="M12 8h8l5 5v13a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" fill="var(--on-primary)"/><path d="M20 8v5h5" fill="none" stroke="var(--primary)" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 19h8M14 23h5" fill="none" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round"/></svg>
+</span>
+<span class="brand-text">
+<span class="brand-name">Wonder<span class="brand-accent">PDF</span></span>
+<span class="brand-by">by wondermayank</span>
+</span>
+</a>
+<div class="nav-right">
+<nav aria-label="Main navigation" class="nav-icons">
+<a aria-label="Home" class="nav-request nav-home" href="https://project.wondermayank.in/" title="Home"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></a>
+<button aria-label="Search tools" class="nav-request" id="navSearch" title="Search tools (Ctrl K)" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
+<a aria-label="Help" class="nav-request" href="https://project.wondermayank.in/help/pdf" rel="noopener noreferrer" target="_blank" title="Help"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></a>
+</nav>
+<button aria-label="Toggle dark mode" aria-pressed="false" class="theme-btn" id="themeBtn" type="button">
+<svg fill="none" id="themeIconSun" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+<svg fill="none" id="themeIconMoon" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+</button>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Menu" class="ham-btn" id="hamBtn" type="button">
+<svg aria-hidden="true" class="ham-icon" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path class="ham-top" d="M3 6h18"/><path class="ham-mid" d="M3 12h18"/><path class="ham-bot" d="M3 18h18"/></svg>
+</button>
+</div>
+</div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu"></div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <div class="wrap">
+    <span class="hf hf1" style="--c:var(--red);--k:var(--red-ink)" aria-hidden="true">pdf</span>
+    <span class="hf hf2" style="--c:var(--green);--k:var(--green-ink)" aria-hidden="true">xlsx</span>
+    <span class="hf hf3" style="--c:var(--blue);--k:var(--blue-ink)" aria-hidden="true">docx</span>
+    <span class="hf hf4" style="--c:var(--pink);--k:var(--pink-ink)" aria-hidden="true">jpg</span>
+
+    <span class="hero-badge"><span class="hero-dot"></span>100% free · No login</span>
+    <h1 id="heroTitle">Every PDF tool you need. <span class="accent">No more finding.</span></h1>
+    <p class="hero-sub">100+ powerful PDF tools — completely free, no account, no watermark. Merge, split, compress, convert, and secure your documents in seconds.</p>
+
+    <div class="search-box" id="searchBox">
+      <div class="pill-search" id="pill" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search PDF tools" aria-label="Search PDF tools" aria-controls="res" aria-expanded="false" role="combobox" aria-autocomplete="list">
+        <button class="clr" id="clr" type="button" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <kbd class="kb">Ctrl K</kbd>
+        <button class="go" id="go" type="button">Search</button>
+      </div>
+      <div class="s-res" id="res" role="listbox" aria-label="Matching PDF tools"></div>
+      <p class="sr-only" id="sStatus" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="pop-row">
+      <span class="pop-label">Popular tools</span>
+      <div class="chip-row" id="popular"></div>
+    </div>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="#tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg>Explore all tools</a>
+      <a class="btn btn-secondary btn-lg" href="https://project.wondermayank.in/help/pdf" target="_blank" rel="noopener noreferrer">Help centre</a>
+    </div>
+
+    <div class="hero-trust">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>100% free</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>No login required</span>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><b id="heroCount" style="font-weight:600">100+</b> tools</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="sec sec-alt sec-tight" aria-label="WonderPDF at a glance">
+  <div class="wrap">
+    <div class="stats">
+      <div class="card stat sr"><b id="statTools">100+</b><span>PDF tools</span></div>
+      <div class="card stat sr"><b>100%</b><span>Free &amp; no login</span></div>
+      <div class="card stat sr"><b>0</b><span>Watermarks</span></div>
+      <div class="card stat sr"><b>&infin;</b><span>Files per day</span></div>
+      <div class="card stat sr"><b>256-bit</b><span>SSL encrypted</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS (categories are built by the script below) ============ -->
+<div id="tools"></div>
+
+<!-- ============ WHY ============ -->
+<section class="sec sec-alt" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">PDF toolkit</span>
+      <h2>Every tool you need. <span class="accent">Zero friction.</span></h2>
+      <p>Free forever · No signup · No watermark · Works on any device</p>
+    </div>
+    <div class="why">
+      <div class="card sr"><div class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><h3>Free forever</h3><p>Every tool is free to use. No trial, no paywall and no limit on files per day.</p></div>
+      <div class="card sr"><div class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>No login, no watermark</h3><p>Open a tool and start. Your finished PDF has no watermark and no account is needed.</p></div>
+      <div class="card sr"><div class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Works on any device</h3><p>Use WonderPDF on your phone, tablet or laptop with a secure 256-bit SSL connection.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wmf">
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="i-instagram" viewBox="0 0 2500 2500"><defs><radialGradient id="ig-grad-a" cx="332.14" cy="2511.81" r="3263.54" gradientUnits="userSpaceOnUse"><stop offset=".09" stop-color="#fa8f21"/><stop offset=".78" stop-color="#d82d7e"/></radialGradient><radialGradient id="ig-grad-b" cx="1516.14" cy="2623.81" r="2572.12" gradientUnits="userSpaceOnUse"><stop offset=".64" stop-color="#8c3aaa" stop-opacity="0"/><stop offset="1" stop-color="#8c3aaa"/></radialGradient></defs><path d="M833.4,1250c0-230.11,186.49-416.7,416.6-416.7s416.7,186.59,416.7,416.7-186.59,416.7-416.7,416.7S833.4,1480.11,833.4,1250m-225.26,0c0,354.5,287.36,641.86,641.86,641.86S1891.86,1604.5,1891.86,1250,1604.5,608.14,1250,608.14,608.14,895.5,608.14,1250M1767.27,582.69a150,150,0,1,0,150.06-149.94h-0.06a150.07,150.07,0,0,0-150,149.94M745,2267.47c-121.87-5.55-188.11-25.85-232.13-43-58.36-22.72-100-49.78-143.78-93.5s-70.88-85.32-93.5-143.68c-17.16-44-37.46-110.26-43-232.13-6.06-131.76-7.27-171.34-7.27-505.15s1.31-373.28,7.27-505.15c5.55-121.87,26-188,43-232.13,22.72-58.36,49.78-100,93.5-143.78s85.32-70.88,143.78-93.5c44-17.16,110.26-37.46,232.13-43,131.76-6.06,171.34-7.27,505-7.27s373.28,1.31,505.15,7.27c121.87,5.55,188,26,232.13,43,58.36,22.62,100,49.78,143.78,93.5s70.78,85.42,93.5,143.78c17.16,44,37.46,110.26,43,232.13,6.06,131.87,7.27,171.34,7.27,505.15s-1.21,373.28-7.27,505.15c-5.55,121.87-25.95,188.11-43,232.13-22.72,58.36-49.78,100-93.5,143.68s-85.42,70.78-143.78,93.5c-44,17.16-110.26,37.46-232.13,43-131.76,6.06-171.34,7.27-505.15,7.27s-373.28-1.21-505-7.27M734.65,7.57c-133.07,6.06-224,27.16-303.41,58.06C349,97.54,279.38,140.35,209.81,209.81S97.54,349,65.63,431.24c-30.9,79.46-52,170.34-58.06,303.41C1.41,867.93,0,910.54,0,1250s1.41,382.07,7.57,515.35c6.06,133.08,27.16,223.95,58.06,303.41,31.91,82.19,74.62,152,144.18,221.43S349,2402.37,431.24,2434.37c79.56,30.9,170.34,52,303.41,58.06C868,2498.49,910.54,2500,1250,2500s382.07-1.41,515.35-7.57c133.08-6.06,223.95-27.16,303.41-58.06,82.19-32,151.86-74.72,221.43-144.18s112.18-139.24,144.18-221.43c30.9-79.46,52.1-170.34,58.06-303.41,6.06-133.38,7.47-175.89,7.47-515.35s-1.41-382.07-7.47-515.35c-6.06-133.08-27.16-224-58.06-303.41-32-82.19-74.72-151.86-144.18-221.43S2150.95,97.54,2068.86,65.63c-79.56-30.9-170.44-52.1-303.41-58.06C1632.17,1.51,1589.56,0,1250.1,0S868,1.41,734.65,7.57" fill="url(#ig-grad-a)"/><path d="M833.4,1250c0-230.11,186.49-416.7,416.6-416.7s416.7,186.59,416.7,416.7-186.59,416.7-416.7,416.7S833.4,1480.11,833.4,1250m-225.26,0c0,354.5,287.36,641.86,641.86,641.86S1891.86,1604.5,1891.86,1250,1604.5,608.14,1250,608.14,608.14,895.5,608.14,1250M1767.27,582.69a150,150,0,1,0,150.06-149.94h-0.06a150.07,150.07,0,0,0-150,149.94M745,2267.47c-121.87-5.55-188.11-25.85-232.13-43-58.36-22.72-100-49.78-143.78-93.5s-70.88-85.32-93.5-143.68c-17.16-44-37.46-110.26-43-232.13-6.06-131.76-7.27-171.34-7.27-505.15s1.31-373.28,7.27-505.15c5.55-121.87,26-188,43-232.13,22.72-58.36,49.78-100,93.5-143.78s85.32-70.88,143.78-93.5c44-17.16,110.26-37.46,232.13-43,131.76-6.06,171.34-7.27,505-7.27s373.28,1.31,505.15,7.27c121.87,5.55,188,26,232.13,43,58.36,22.62,100,49.78,143.78,93.5s70.78,85.42,93.5,143.78c17.16,44,37.46,110.26,43,232.13,6.06,131.87,7.27,171.34,7.27,505.15s-1.21,373.28-7.27,505.15c-5.55,121.87-25.95,188.11-43,232.13-22.72,58.36-49.78,100-93.5,143.68s-85.42,70.78-143.78,93.5c-44,17.16-110.26,37.46-232.13,43-131.76,6.06-171.34,7.27-505.15,7.27s-373.28-1.21-505-7.27M734.65,7.57c-133.07,6.06-224,27.16-303.41,58.06C349,97.54,279.38,140.35,209.81,209.81S97.54,349,65.63,431.24c-30.9,79.46-52,170.34-58.06,303.41C1.41,867.93,0,910.54,0,1250s1.41,382.07,7.57,515.35c6.06,133.08,27.16,223.95,58.06,303.41,31.91,82.19,74.62,152,144.18,221.43S349,2402.37,431.24,2434.37c79.56,30.9,170.34,52,303.41,58.06C868,2498.49,910.54,2500,1250,2500s382.07-1.41,515.35-7.57c133.08-6.06,223.95-27.16,303.41-58.06,82.19-32,151.86-74.72,221.43-144.18s112.18-139.24,144.18-221.43c30.9-79.46,52.1-170.34,58.06-303.41,6.06-133.38,7.47-175.89,7.47-515.35s-1.41-382.07-7.47-515.35c-6.06-133.08-27.16-224-58.06-303.41-32-82.19-74.72-151.86-144.18-221.43S2150.95,97.54,2068.86,65.63c-79.56-30.9-170.44-52.1-303.41-58.06C1632.17,1.51,1589.56,0,1250.1,0S868,1.41,734.65,7.57" fill="url(#ig-grad-b)"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 256 180"><path fill="red" d="M250.346 28.075A32.18 32.18 0 0 0 227.69 5.418C207.824 0 127.87 0 127.87 0S47.912.164 28.046 5.582A32.18 32.18 0 0 0 5.39 28.24c-6.009 35.298-8.34 89.084.165 122.97a32.18 32.18 0 0 0 22.656 22.657c19.866 5.418 99.822 5.418 99.822 5.418s79.955 0 99.82-5.418a32.18 32.18 0 0 0 22.657-22.657c6.338-35.348 8.291-89.1-.164-123.134"/><path fill="#fff" d="m102.421 128.06l66.328-38.418l-66.328-38.418z"/></symbol>
+<symbol id="i-x" viewBox="0 0 512 512"><path fill="currentColor" d="M389.2 48h70.6L305.6 224.2L487 464H345L233.7 318.6L106.5 464H35.8l164.9-188.5L26.8 48h145.6l100.5 132.9zm-24.8 373.8h39.1L151.1 88h-42z"/></symbol>
+<symbol id="i-reddit" viewBox="0 0 256 256"><circle cx="128" cy="128" r="128" fill="#ff4500"/><path fill="#fff" d="M213.15 129.22c0-10.376-8.391-18.617-18.617-18.617a18.74 18.74 0 0 0-12.97 5.189c-12.818-9.157-30.368-15.107-49.9-15.87l8.544-39.981l27.773 5.95c.307 7.02 6.104 12.667 13.278 12.667c7.324 0 13.275-5.95 13.275-13.278c0-7.324-5.95-13.275-13.275-13.275c-5.188 0-9.768 3.052-11.904 7.478l-30.976-6.562c-.916-.154-1.832 0-2.443.458c-.763.458-1.22 1.22-1.371 2.136l-9.464 44.558c-19.837.612-37.692 6.562-50.662 15.872a18.74 18.74 0 0 0-12.971-5.188c-10.377 0-18.617 8.391-18.617 18.617c0 7.629 4.577 14.037 10.988 16.939a33.6 33.6 0 0 0-.458 5.646c0 28.686 33.42 52.036 74.621 52.036c41.202 0 74.622-23.196 74.622-52.036a35 35 0 0 0-.458-5.646c6.408-2.902 10.985-9.464 10.985-17.093M85.272 142.495c0-7.324 5.95-13.275 13.278-13.275c7.324 0 13.275 5.95 13.275 13.275s-5.95 13.278-13.275 13.278c-7.327.15-13.278-5.953-13.278-13.278m74.317 35.251c-9.156 9.157-26.553 9.768-31.588 9.768c-5.188 0-22.584-.765-31.59-9.768c-1.371-1.373-1.371-3.51 0-4.883c1.374-1.371 3.51-1.371 4.884 0c5.8 5.8 18.008 7.782 26.706 7.782s21.058-1.983 26.704-7.782c1.374-1.371 3.51-1.371 4.884 0c1.22 1.373 1.22 3.51 0 4.883m-2.443-21.822c-7.325 0-13.275-5.95-13.275-13.275s5.95-13.275 13.275-13.275c7.327 0 13.277 5.95 13.277 13.275c0 7.17-5.95 13.275-13.277 13.275"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 256 256"><defs><linearGradient id="tg-grad" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#2aabee"/><stop offset="100%" stop-color="#229ed9"/></linearGradient></defs><path fill="url(#tg-grad)" d="M128 0C94.06 0 61.48 13.494 37.5 37.49A128.04 128.04 0 0 0 0 128c0 33.934 13.5 66.514 37.5 90.51C61.48 242.506 94.06 256 128 256s66.52-13.494 90.5-37.49c24-23.996 37.5-56.576 37.5-90.51s-13.5-66.514-37.5-90.51C194.52 13.494 161.94 0 128 0"/><path fill="#fff" d="M57.94 126.648q55.98-24.384 74.64-32.152c35.56-14.786 42.94-17.354 47.76-17.441c1.06-.017 3.42.245 4.96 1.49c1.28 1.05 1.64 2.47 1.82 3.467c.16.996.38 3.266.2 5.038c-1.92 20.24-10.26 69.356-14.5 92.026c-1.78 9.592-5.32 12.808-8.74 13.122c-7.44.684-13.08-4.912-20.28-9.63c-11.26-7.386-17.62-11.982-28.56-19.188c-12.64-8.328-4.44-12.906 2.76-20.386c1.88-1.958 34.64-31.748 35.26-34.45c.08-.338.16-1.598-.6-2.262c-.74-.666-1.84-.438-2.64-.258c-1.14.256-19.12 12.152-54 35.686c-5.1 3.508-9.72 5.218-13.88 5.128c-4.56-.098-13.36-2.584-19.9-4.708c-8-2.606-14.38-3.984-13.82-8.41c.28-2.304 3.46-4.662 9.52-7.072"/></symbol>
+</defs>
+</svg>
+
+<div class="wmf-wrap">
+<div class="wmf-grid">
+<div class="wmf-brand-col">
+<a aria-label="WonderMayank home" class="wmf-brand" href="https://wondermayank.in/">
+<span class="wmf-mark"><img alt="WonderMayank logo" decoding="async" height="36" loading="lazy" src="/favicon.svg" width="36"></span>
+<span class="wmf-brand-text">
+<span class="wmf-brand-name">Wonder<span class="wmf-accent">Mayank</span></span>
+<span class="wmf-brand-by">Web Developer &amp; Creator</span>
+</span>
+</a>
+<p class="wmf-desc">Free project tools, vibecoding experiments and exam-prep resources for Indian students.</p>
+<a aria-label="Meet Tiny and Byte, the Wondermayank mascots" class="wmf-mascot" href="https://wondermayank.in/mascot/">
+<img alt="Tiny and Byte, the Wondermayank mascots" decoding="async" height="40" loading="lazy" src="https://wondermayank.in/mascot/img/duo-thumb.webp" width="72">
+<span><b>Meet Tiny &amp; Byte</b><small>Our mascots</small></span>
+</a>
+<div class="wmf-social">
+<div>
+<div class="wmf-social-label">Wondermayank</div>
+<div class="wmf-social-row">
+<a aria-label="Wondermayank on Instagram" class="wmf-social-btn" href="https://www.instagram.com/wondermayank" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+<a aria-label="Wondermayank on YouTube" class="wmf-social-btn" href="https://www.youtube.com/@wondermayank" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+<a aria-label="Wondermayank on X" class="wmf-social-btn" href="https://x.com/wondermayankx" rel="noopener noreferrer" target="_blank" title="X"><svg aria-hidden="true"><use href="#i-x"></use></svg></a>
+<a aria-label="Wondermayank on Reddit" class="wmf-social-btn" href="https://www.reddit.com/user/wondermayankx" rel="noopener noreferrer" target="_blank" title="Reddit"><svg aria-hidden="true"><use href="#i-reddit"></use></svg></a>
+<a aria-label="Wondermayank on Telegram" class="wmf-social-btn" href="https://t.me/wondermayank" rel="noopener noreferrer" target="_blank" title="Telegram"><svg aria-hidden="true"><use href="#i-telegram"></use></svg></a>
+</div>
+</div>
+<div>
+<div class="wmf-social-label">ThunderStudy</div>
+<div class="wmf-social-row">
+<a aria-label="ThunderStudy on Instagram" class="wmf-social-btn" href="https://www.instagram.com/thunderstudyx" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+<a aria-label="ThunderStudy on YouTube" class="wmf-social-btn" href="https://www.youtube.com/@thunderstudy_official" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+<a aria-label="ThunderStudy on X" class="wmf-social-btn" href="https://x.com/thunderstudyx" rel="noopener noreferrer" target="_blank" title="X"><svg aria-hidden="true"><use href="#i-x"></use></svg></a>
+<a aria-label="ThunderStudy on Reddit" class="wmf-social-btn" href="https://www.reddit.com/user/thunderstudyx" rel="noopener noreferrer" target="_blank" title="Reddit"><svg aria-hidden="true"><use href="#i-reddit"></use></svg></a>
+<a aria-label="ThunderStudy on Telegram" class="wmf-social-btn" href="https://t.me/thunderstudy" rel="noopener noreferrer" target="_blank" title="Telegram"><svg aria-hidden="true"><use href="#i-telegram"></use></svg></a>
+</div>
+</div>
+</div>
+</div>
+<nav aria-label="ThunderStudy">
+<h2 class="wmf-title">ThunderStudy</h2>
+<ul class="wmf-links">
+<li><a href="https://thunderstudy.indevs.in/">ThunderStudy</a></li>
+<li><a href="https://thundertest.indevs.in/">CBT Mock</a></li>
+<li><a aria-label="ThunderStudy blog" href="https://blog.thunderstudy.indevs.in/">Blog</a></li>
+<li><a aria-label="ThunderStudy AI home" href="https://ai.thunderstudy.indevs.in/">AI</a></li>
+</ul>
+</nav>
+<nav aria-label="Support">
+<h2 class="wmf-title">Support</h2>
+<ul class="wmf-links">
+<li><a aria-label="Wondermayank FAQ" href="https://wondermayank.in/faq">FAQ</a></li>
+<li><a aria-label="Email Wondermayank" href="https://wondermayank.in/mail">Mail</a></li>
+<li><a href="https://wondermayank.in/contact">Contact</a></li>
+<li><a href="https://wondermayank.in/copyright">Copyright</a></li>
+<li><a href="https://wondermayank.in/legal">Legal</a></li>
+</ul>
+</nav>
+<nav aria-label="wondermayank">
+<h2 class="wmf-title">wondermayank</h2>
+<ul class="wmf-links">
+<li><a href="https://make.wondermayank.in/">Vibecoding</a></li>
+<li><a href="https://project.wondermayank.in/">Useful Projects</a></li>
+<li><a href="https://wondermayank.in/">Portfolio</a></li>
+<li><a href="https://wondermayank.in/about">About</a></li>
+<li><a href="https://wondermayank.in/new">New</a></li>
+<li><a href="https://wondermayank.in/mascot/">Mascot</a></li>
+<li><a aria-label="Wondermayank blog" href="https://blog.wondermayank.indevs.in/">Blog</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="wmf-bottom">
+<div class="wmf-wrap wmf-bottom-inner">
+<div class="wmf-copy">&copy; 2026 WonderMayank. All rights reserved.</div>
+<nav aria-label="Legal" class="wmf-legal">
+<a href="https://wondermayank.in/cookies">Cookies</a>
+<a href="https://wondermayank.in/terms">Terms</a>
+<a href="https://wondermayank.in/privacy">Privacy</a>
+<a href="https://wondermayank.in/disclaimer">Disclaimer</a>
+<a href="https://wondermayank.in/sitemap">Sitemap</a>
+</nav>
+</div>
+</div>
+</footer>
+
+<a class="to-top" id="toTop" href="#top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 13 5-5 5 5M7 19l5-5 5 5"/></svg></a>
+
+<script>
+(function(){
+  var BASE='https://project.wondermayank.in/tools/pdf';
+  var $=function(id){return document.getElementById(id);};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- LOADER ---------- */
+  var loader=$('loader'),t0=Date.now(),gone=false;
+  function hideLoader(){
+    if(gone||!loader)return; gone=true;
+    var wait=Math.max(0,900-(Date.now()-t0));
+    setTimeout(function(){ loader.classList.add('full'); setTimeout(function(){ loader.classList.add('hide'); },250); },wait);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',hideLoader); else hideLoader();
+  setTimeout(hideLoader,3000);
+
+  /* ---------- THEME ---------- */
+  var themeBtn=$('themeBtn');
+  function syncTheme(){ themeBtn.setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false'); }
+  syncTheme();
+  themeBtn.addEventListener('click',function(){
+    var de=document.documentElement,next=de.getAttribute('data-theme')==='dark'?'light':'dark';
+    function apply(){ de.setAttribute('data-theme',next); try{localStorage.setItem('theme',next);}catch(e){} var mt=$('metaTheme'); if(mt)mt.setAttribute('content',next==='dark'?'#9A7AFB':'#573AFC'); syncTheme(); }
+    if(!document.startViewTransition||reduce){ apply(); return; }
+    var r=themeBtn.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+    var rad=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+    de.classList.add('theme-swap');
+    var t=document.startViewTransition(apply);
+    t.ready.then(function(){ de.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+rad+'px at '+x+'px '+y+'px)']},{duration:650,easing:'cubic-bezier(.4,0,.2,1)',pseudoElement:'::view-transition-new(root)'}); });
+    t.finished.then(function(){ de.classList.remove('theme-swap'); },function(){ de.classList.remove('theme-swap'); });
+  });
+
+  /* ---------- ICONS (inline SVG paths, 24px grid) ---------- */
+  var IC={
+    organize:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+    'to-pdf':'<path d="M20 11a8 8 0 0 0-14-4M4 13a8 8 0 0 0 14 4M5 3v4h4M19 21v-4h-4"/>',
+    'from-pdf':'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5M12 3v12"/>',
+    security:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    optimize:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',
+    advanced:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+    merge:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+    split:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>',
+    compress:'<path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/>',
+    file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/>',
+    image:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="m21 15-5-5L5 21"/>',
+    ocr:'<path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M8 12h8"/>',
+    search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/>',
+    home:'<path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+    help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>'
+  };
+  var CHEV='<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+  function svg(p,cls){return '<svg'+(cls?' class="'+cls+'"':'')+' viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';}
+
+  /* ---------- DATA ---------- */
+  var categories=[{"id":"organize","label":"Organize & Manage","tools":[{"n":"PDF Merger","d":"Combine multiple PDFs into one","s":"merger"},{"n":"PDF Splitter","d":"Split into separate files","s":"splitter"},{"n":"Extract Pages","d":"Pick specific pages to extract","s":"extract-pages"},{"n":"Delete Pages","d":"Remove unwanted pages","s":"delete-pages"},{"n":"Rotate PDF","d":"Rotate pages to any angle","s":"rotate"},{"n":"Reorder Pages","d":"Drag & drop to reorder","s":"reorder"},{"n":"PDF Shuffle","d":"Randomize page order","s":"shuffle"},{"n":"Bookmarks Manager","d":"Add & manage bookmarks","s":"bookmarks"},{"n":"Page Numbers","d":"Add custom page numbering","s":"page-numbers"},{"n":"PDF Crop","d":"Crop & trim page margins","s":"crop"},{"n":"Print to PDF","d":"Print any file as PDF","s":"print"},{"n":"Resize PDF","d":"Change page dimensions","s":"resize"},{"n":"PDF Binder","d":"Bind chapters into one doc","s":"binder"},{"n":"Batch Process","d":"Process multiple PDFs at once","s":"batch"},{"n":"PDF Preview","d":"Preview without downloading","s":"preview"}]},{"id":"to-pdf","label":"Convert to PDF","tools":[{"n":"Word to PDF","d":"DOCX/DOC → PDF instantly","s":"word-to-pdf"},{"n":"Excel to PDF","d":"XLSX/XLS → PDF sheets","s":"excel-to-pdf"},{"n":"PowerPoint to PDF","d":"PPTX/PPT → PDF slides","s":"ppt-to-pdf"},{"n":"Image to PDF","d":"JPG, PNG, WEBP → PDF","s":"image-to-pdf"},{"n":"HTML to PDF","d":"Webpage or URL → PDF","s":"html-to-pdf"},{"n":"EPUB to PDF","d":"eBook → PDF convert","s":"epub-to-pdf"},{"n":"TXT to PDF","d":"Plain text → styled PDF","s":"txt-to-pdf"},{"n":"SVG to PDF","d":"Vector art → PDF","s":"svg-to-pdf"},{"n":"CSV to PDF","d":"Spreadsheet data → PDF","s":"csv-to-pdf"},{"n":"Email to PDF","d":"MSG/EML → PDF archive","s":"email-to-pdf"},{"n":"ODT to PDF","d":"LibreOffice Writer → PDF","s":"odt-to-pdf"},{"n":"RTF to PDF","d":"Rich text format → PDF","s":"rtf-to-pdf"},{"n":"Markdown to PDF","d":"MD files → styled PDF","s":"markdown-to-pdf"},{"n":"Pages to PDF","d":"Apple Pages → PDF","s":"pages-to-pdf"},{"n":"PSD to PDF","d":"Photoshop file → PDF","s":"psd-to-pdf"}]},{"id":"from-pdf","label":"Convert from PDF","tools":[{"n":"PDF to Word","d":"PDF → editable DOCX","s":"pdf-to-word"},{"n":"PDF to Excel","d":"Tables → XLSX spreadsheet","s":"pdf-to-excel"},{"n":"PDF to PowerPoint","d":"PDF → editable PPTX","s":"pdf-to-ppt"},{"n":"PDF to JPG","d":"Export pages as JPG images","s":"pdf-to-jpg"},{"n":"PDF to PNG","d":"High-resolution PNG export","s":"pdf-to-png"},{"n":"PDF to EPUB","d":"PDF → e-reader format","s":"pdf-to-epub"},{"n":"PDF to TXT","d":"Extract all readable text","s":"pdf-to-txt"},{"n":"PDF to HTML","d":"PDF → web page format","s":"pdf-to-html"},{"n":"PDF to CSV","d":"Extract tables as CSV data","s":"pdf-to-csv"},{"n":"PDF to ZIP","d":"Bundle all pages as ZIP","s":"pdf-to-zip"},{"n":"PDF to SVG","d":"Convert pages to vector SVG","s":"pdf-to-svg"},{"n":"PDF to GIF","d":"Animated page preview GIF","s":"pdf-to-gif"},{"n":"PDF to TIFF","d":"High-quality TIFF export","s":"pdf-to-tiff"},{"n":"PDF to WEBP","d":"Modern web image format","s":"pdf-to-webp"},{"n":"PDF to ODT","d":"PDF → LibreOffice Writer","s":"pdf-to-odt"},{"n":"PDF Per Page","d":"PDF Slide To Print","s":"pageper"}]},{"id":"security","label":"Security & Privacy","tools":[{"n":"Add Password","d":"Encrypt PDF with password","s":"password"},{"n":"Remove Password","d":"Unlock password-protected PDF","s":"unlock"},{"n":"Add Watermark","d":"Text or image watermark","s":"watermark"},{"n":"Remove Watermark","d":"Erase watermarks from PDF","s":"remove-watermark"},{"n":"Sign PDF","d":"Add digital signature","s":"sign"},{"n":"Redact PDF","d":"Black out sensitive info","s":"redact"},{"n":"Certify PDF","d":"Add certificate to document","s":"certify"},{"n":"Permissions","d":"Set print / copy / edit rights","s":"permissions"},{"n":"Flatten PDF","d":"Remove interactive form fields","s":"flatten"},{"n":"Remove Metadata","d":"Strip personal / hidden data","s":"remove-metadata"},{"n":"PDF Validator","d":"Check PDF/A compliance","s":"validate"},{"n":"Check Signature","d":"Verify digital signatures","s":"verify-signature"},{"n":"Change Password","d":"Update document password","s":"change-password"},{"n":"Restrict Editing","d":"Lock content from editing","s":"restrict-editing"},{"n":"Audit Trail","d":"View document change log","s":"audit-trail"}]},{"id":"optimize","label":"Optimize & Compress","tools":[{"n":"Compress PDF","d":"Reduce file size drastically","s":"compress"},{"n":"Optimize for Web","d":"Fast-loading web-ready PDF","s":"optimize-web"},{"n":"Optimize for Print","d":"High-res print-ready PDF","s":"optimize-print"},{"n":"Optimize for Mobile","d":"Small size for mobile devices","s":"optimize-mobile"},{"n":"Lossless Compress","d":"Reduce size without quality loss","s":"lossless-compress"},{"n":"PDF Analyser","d":"Inspect file size & structure","s":"analyser"},{"n":"Image Compression","d":"Compress embedded images","s":"image-compress"},{"n":"DPI Converter","d":"Change image resolution / DPI","s":"dpi"},{"n":"Grayscale PDF","d":"Convert full colour to B&W","s":"grayscale"},{"n":"Linearize PDF","d":"Enable fast web streaming","s":"linearize"}]},{"id":"edit","label":"Edit & Annotate","tools":[{"n":"Edit PDF","d":"Add and edit text & shapes","s":"edit"},{"n":"Annotate PDF","d":"Highlight, comment, underline","s":"annotate"},{"n":"OCR PDF","d":"Make scanned PDFs searchable","s":"ocr"},{"n":"Deskew PDF","d":"Straighten crooked scans","s":"deskew"},{"n":"PDF Form Filler","d":"Fill interactive PDF forms","s":"form-filler"},{"n":"PDF Form Creator","d":"Create fillable form fields","s":"form-creator"},{"n":"PDF Compare","d":"Diff two versions side-by-side","s":"compare"},{"n":"Edit Metadata","d":"Change title, author, keywords","s":"metadata"},{"n":"Add Hyperlinks","d":"Insert clickable links into PDF","s":"hyperlink"},{"n":"Insert Image","d":"Add images anywhere in PDF","s":"add-image"},{"n":"Headers & Footers","d":"Add custom header and footer","s":"header-footer"},{"n":"Ruler & Measure","d":"Measure distances on PDF","s":"measure"},{"n":"Draw on PDF","d":"Freehand drawing tool","s":"draw"},{"n":"Sticky Notes","d":"Add pop-up comment notes","s":"sticky-notes"},{"n":"PDF Colouring","d":"Colour-fill text & shapes","s":"colour-fill"}]},{"id":"advanced","label":"Advanced & Developer","tools":[{"n":"PDF/A Converter","d":"Archive-compliant PDF/A","s":"pdf-a"},{"n":"Flatten Layers","d":"Merge all PDF layers into one","s":"flatten-layers"},{"n":"PDF to XML","d":"Extract structure as XML","s":"pdf-to-xml"},{"n":"Extract Attachments","d":"Save embedded file attachments","s":"extract-attachments"},{"n":"Embed Attachments","d":"Attach files inside PDF","s":"embed-attachments"},{"n":"Extract Images","d":"Save all embedded images","s":"extract-images"},{"n":"Extract Tables","d":"Pull tables into spreadsheet","s":"extract-tables"},{"n":"PDF Link Extractor","d":"List all hyperlinks in PDF","s":"extract-links"},{"n":"Invoice Generator","d":"Create PDF invoices fast","s":"invoice"},{"n":"Chart to PDF","d":"Export chart images as PDF","s":"chart-to-pdf"},{"n":"Screenshot to PDF","d":"Convert screenshots to PDF","s":"screenshot-to-pdf"},{"n":"QR Code to PDF","d":"Add QR codes to pages","s":"qr-code"},{"n":"PDF Page Layout","d":"Print booklet / 2-up / 4-up","s":"page-layout"},{"n":"PDF Newsletter","d":"Multi-column layout tool","s":"newsletter"},{"n":"PDF Inspector","d":"View raw PDF internals","s":"inspector"}]}];
+  var META={
+    organize:{c:'blue',d:'Merge, split, rotate and reorder your pages.'},
+    'to-pdf':{c:'green',d:'Turn Word, Excel, images and more into PDF.'},
+    'from-pdf':{c:'yellow',d:'Export PDF pages to Word, Excel, images and more.'},
+    security:{c:'orange',d:'Lock, unlock, sign and clean your PDFs.'},
+    optimize:{c:'purple',d:'Make files smaller, or ready for web and print.'},
+    edit:{c:'cyan',d:'Edit text, annotate, fill forms and run OCR.'},
+    advanced:{c:'teal',d:'Extract data, build invoices and inspect PDF internals.'}
+  };
+
+  /* per-tool icon paths and the card builders for each category */
+  var P={
+    layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+    scissors:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>',
+    trash:'<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>',
+    rotate:'<path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/>',
+    shuffle:'<path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',
+    num:'<path d="M5 9h14M5 15h14M10 3 8 21M16 3l-2 18"/>',
+    crop:'<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>',
+    print:'<path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/>',
+    resize:'<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>',
+    mark:'<path d="M6 3h12v18l-6-4-6 4z"/>',
+    eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    drop:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',
+    redact:'<rect x="3" y="9" width="18" height="6" rx="2"/><path d="M7 4v3M12 4v3M17 4v3M7 17v3M12 17v3M17 17v3"/>',
+    shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+    tag:'<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/>',
+    globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+    phone:'<rect x="7" y="2" width="10" height="20" rx="3"/><path d="M11 18h2"/>',
+    chart:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+    gray:'<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/>',
+    form:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h4"/>',
+    compare:'<path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3M12 2v20"/>',
+    link:'<path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
+    hf:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M4 8h16M4 16h16"/>',
+    ruler:'<rect x="2" y="8" width="20" height="8" rx="2"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/>',
+    note:'<path d="M4 4h16v10l-6 6H4z"/><path d="M14 20v-6h6"/>',
+    code:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+    clip:'<path d="m21 11-9 9a5 5 0 0 1-7-7l9-9a3.5 3.5 0 0 1 5 5l-9 9a2 2 0 0 1-3-3l8-8"/>',
+    table:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>',
+    receipt:'<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/>',
+    shot:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/>',
+    qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v1M14 21h3M21 18v3"/>',
+    grid:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',
+    lock:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    unlock:'<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>'
+  };
+  var RULES=[[/remove password|unlock/,'unlock'],[/password|permission|restrict/,'lock'],[/watermark|colour/,'drop'],
+    [/merge|binder|batch|flatten/,'layers'],[/split|extract pages/,'scissors'],[/delete/,'trash'],[/rotate|deskew/,'rotate'],[/reorder|shuffle/,'shuffle'],
+    [/number/,'num'],[/crop/,'crop'],[/print/,'print'],[/resize|dpi/,'resize'],[/bookmark/,'mark'],[/preview|inspector/,'eye'],
+    [/verify|signature|validat|certify|audit|pdf\/a/,'shield'],[/redact/,'redact'],[/metadata/,'tag'],[/sign|draw|annotate|edit pdf/,'pen'],
+    [/web/,'globe'],[/mobile/,'phone'],[/analys|chart/,'chart'],[/grayscale/,'gray'],[/form/,'form'],[/compare/,'compare'],[/hyperlink|link/,'link'],
+    [/header/,'hf'],[/measure/,'ruler'],[/sticky/,'note'],[/xml/,'code'],[/attach/,'clip'],[/table/,'table'],[/invoice/,'receipt'],
+    [/screenshot/,'shot'],[/qr/,'qr'],[/layout|newsletter/,'grid'],[/image|insert/,'image'],[/ocr/,'ocr'],[/compress|lossless|linearize/,'compress']];
+  function iconKey(t){var nm=t.n.toLowerCase();for(var i=0;i<RULES.length;i++){if(RULES[i][0].test(nm))return RULES[i][1];}return '';}
+  function toolIcon(cid,t){var k=iconKey(t);return (k&&(P[k]||IC[k]))||IC[cid]||IC.file;}
+  var TOEXT={word:'DOCX',excel:'XLSX',ppt:'PPTX',image:'JPG',html:'HTML',epub:'EPUB',txt:'TXT',svg:'SVG',csv:'CSV',email:'EML',odt:'ODT',rtf:'RTF',markdown:'MD',pages:'PAGES',psd:'PSD'};
+  var FROMEXT={word:'DOCX',excel:'XLSX',ppt:'PPTX'};
+  function extTo(t){return TOEXT[t.s.split('-')[0]]||t.s.split('-')[0].toUpperCase().slice(0,5);}
+  function extFrom(t){if(t.s==='pageper')return 'PAGES';var k=t.s.replace('pdf-to-','');return FROMEXT[k]||k.toUpperCase().slice(0,5);}
+  var DLI='<span class="dl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg></span>';
+  var ARW='<svg class="arw" viewBox="0 0 32 20" aria-hidden="true"><path d="M2 10h24M20 4l6 6-6 6"/></svg>';
+  function lockSvg(open){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="shk" d="'+(open?'M8 11V8a4 4 0 0 1 7.5-2':'M8 11V8a4 4 0 0 1 8 0v3')+'"/><rect x="5" y="11" width="14" height="10" rx="3"/></svg>';}
+  function card(cat,t,j){
+    var id=cat.id,ic=toolIcon(id,t),name=esc(t.n),desc=esc(t.d);
+    var open='<a class="tcard sr t-'+id+'" style="transition-delay:'+((j%6)*40)+'ms" href="'+BASE+'/'+esc(t.s)+'" target="_blank" rel="noopener" title="'+name+'">';
+    var tt='<span class="tt"><b>'+name+'</b><small>'+desc+'</small></span>';
+    var ti='<span class="ti">'+svg(ic)+'</span>';
+    if(id==='organize') return open+'<span class="face">'+ti+tt+CHEV+'</span></a>';
+    if(id==='to-pdf') return open+'<span class="fx" aria-hidden="true">'+esc(extTo(t))+'</span><span class="tt"><b>'+name+'</b><small>'+desc+'</small><span class="bar" aria-hidden="true"><i></i></span></span>'+DLI+'</a>';
+    if(id==='from-pdf') return open+'<span class="ff" aria-hidden="true"><span class="fx pdf" style="--c:var(--red);--k:var(--red-ink)">pdf</span>'+ARW+'<span class="fx to">'+esc(extFrom(t))+'</span></span>'+tt+'</a>';
+    if(id==='security'){var lk=(ic===P.lock||ic===P.unlock);return open+'<span class="shield"><span class="ring"></span>'+(lk?lockSvg(ic===P.unlock):svg(ic))+'</span>'+tt+CHEV+'</a>';}
+    if(id==='optimize') return open+ti+tt+'<span class="sz" aria-hidden="true"><i></i></span></a>';
+    if(id==='edit') return open+ti+tt+CHEV+'</a>';
+    if(id==='advanced') return open+ti+'<span class="tt"><b>'+name+'</b><small>'+desc+'</small><code>/'+esc(t.s)+'<span class="caret"></span></code></span>'+CHEV+'</a>';
+    return open+ti+tt+CHEV+'</a>';
+  }
+  var GRID={'to-pdf':'w280','from-pdf':'w230','optimize':'w270','advanced':'w280'};
+  function cvars(id){var m=META[id]||{c:'purple'};return '--c:var(--'+m.c+');--k:var(--'+m.c+'-ink)';}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  /* ---------- MENU ---------- */
+  var menu=$('mobileMenu'),ham=$('hamBtn');
+  var mh='';
+  categories.forEach(function(c){ mh+='<a href="#cat-'+c.id+'">'+svg(IC[c.id]||IC.file)+esc(c.label)+'</a>'; });
+  mh+='<a href="https://project.wondermayank.in/help/pdf" target="_blank" rel="noopener noreferrer">'+svg(IC.help)+'Help centre</a>';
+  mh+='<a href="https://project.wondermayank.in/" target="_blank" rel="noopener noreferrer">'+svg(IC.home)+'More free projects</a>';
+  menu.innerHTML=mh;
+  function closeMenu(){ menu.classList.remove('open'); ham.setAttribute('aria-expanded','false'); }
+  ham.addEventListener('click',function(){ var o=menu.classList.toggle('open'); ham.setAttribute('aria-expanded',o?'true':'false'); });
+  menu.addEventListener('click',function(e){ if(e.target.closest('a'))closeMenu(); });
+  document.addEventListener('click',function(e){ if(menu.classList.contains('open')&&!menu.contains(e.target)&&!ham.contains(e.target))closeMenu(); });
+
+  /* ---------- RENDER CATEGORIES ---------- */
+  var host=$('tools'),total=0,all=[];
+  categories.forEach(function(cat,i){
+    total+=cat.tools.length;
+    var m=META[cat.id]||{c:'purple',d:''};
+    var sec=document.createElement('section');
+    sec.className='sec'+(i%2===0?'':' sec-alt');
+    sec.id='cat-'+cat.id;
+    sec.setAttribute('style',cvars(cat.id));
+    var cards='';
+    cat.tools.forEach(function(t,j){
+      all.push({n:t.n,d:t.d,s:t.s,cid:cat.id,cl:cat.label});
+      cards+=card(cat,t,j);
+    });
+    sec.innerHTML='<div class="wrap"><div class="cat-head"><span class="cat-ico">'+svg(IC[cat.id]||IC.file)+'</span>'
+      +'<div><h2>'+esc(cat.label)+'</h2><p>'+esc(m.d)+'</p></div>'
+      +'<span class="badge cat-count">'+cat.tools.length+' tools</span></div>'
+      +'<div class="tgrid '+(GRID[cat.id]||'')+'">'+cards+'</div></div>';
+    host.appendChild(sec);
+  });
+  $('statTools').textContent=total;
+  $('heroCount').textContent=total;
+
+  /* popular tool chips */
+  var POP=[['merger','Merge PDF','merge'],['splitter','Split PDF','split'],['compress','Compress PDF','compress'],['pdf-to-word','PDF to Word','file'],['image-to-pdf','Image to PDF','image'],['password','Add Password','security'],['ocr','OCR PDF','ocr']];
+  var ph='';
+  POP.forEach(function(p){ ph+='<a class="chip" href="'+BASE+'/'+p[0]+'" target="_blank" rel="noopener">'+svg(IC[p[2]])+p[1]+'</a>'; });
+  $('popular').innerHTML=ph;
+
+  /* ---------- SCROLL REVEAL ---------- */
+  var sr=document.querySelectorAll('.sr');
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ (function(el){ el.classList.add('in'); setTimeout(function(){ el.style.transitionDelay=''; },900); })(e.target); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -6% 0px',threshold:.05});
+    sr.forEach(function(el){ io.observe(el); });
+  } else { sr.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* ---------- SEARCH ---------- */
+  var input=$('q'),pill=$('pill'),res=$('res'),clr=$('clr'),go=$('go'),st=$('sStatus');
+  var list=[],cur=-1;
+  function score(t,q){
+    var n=t.n.toLowerCase(),d=t.d.toLowerCase(),s=t.s.toLowerCase();
+    if(n===q)return 0; if(n.indexOf(q)===0)return 1; if(n.indexOf(q)>-1||s.indexOf(q)>-1)return 2; if(d.indexOf(q)>-1)return 3; return -1;
+  }
+  function closeRes(){ res.classList.remove('open'); input.setAttribute('aria-expanded','false'); cur=-1; }
+  function mark(){
+    var items=res.querySelectorAll('.s-item');
+    items.forEach(function(el,i){ el.setAttribute('aria-selected',i===cur?'true':'false'); if(i===cur)el.scrollIntoView({block:'nearest'}); });
+  }
+  function run(){
+    var q=input.value.trim().toLowerCase();
+    pill.classList.toggle('has',q.length>0);
+    if(!q){ closeRes(); list=[]; st.textContent=''; return; }
+    list=all.map(function(t){return {t:t,s:score(t,q)};}).filter(function(x){return x.s>-1;}).sort(function(a,b){return a.s-b.s;}).slice(0,30).map(function(x){return x.t;});
+    res.innerHTML='';
+    if(!list.length){
+      var none=document.createElement('div'); none.className='s-none';
+      none.innerHTML='<span class="ds-ico">'+svg(IC.search)+'</span><b>No match</b><span></span>';
+      none.lastChild.textContent='No tools found for “'+input.value.trim()+'”. Try a shorter word like merge or word.';
+      res.appendChild(none); st.textContent='No tools found';
+    } else {
+      list.forEach(function(t,i){
+        var a=document.createElement('a'); a.className='s-item'; a.setAttribute('role','option'); a.setAttribute('aria-selected','false');
+        a.href=BASE+'/'+t.s; a.target='_blank'; a.rel='noopener'; a.setAttribute('style',cvars(t.cid));
+        a.innerHTML='<span class="s-ico">'+svg(toolIcon(t.cid,t))+'</span><span class="s-txt"><b></b><small></small></span><span class="s-desc"></span>';
+        a.querySelector('b').textContent=t.n; a.querySelector('small').textContent=t.cl; a.querySelector('.s-desc').textContent=t.d;
+        res.appendChild(a);
+      });
+      st.textContent=list.length+(list.length===1?' tool found':' tools found');
+    }
+    cur=-1; res.classList.add('open'); input.setAttribute('aria-expanded','true');
+  }
+  input.addEventListener('input',run);
+  input.addEventListener('focus',function(){ if(input.value.trim())run(); });
+  input.addEventListener('keydown',function(e){
+    var n=res.querySelectorAll('.s-item').length;
+    if(e.key==='ArrowDown'&&n){ e.preventDefault(); cur=(cur+1)%n; mark(); }
+    else if(e.key==='ArrowUp'&&n){ e.preventDefault(); cur=cur<=0?n-1:cur-1; mark(); }
+    else if(e.key==='Enter'){ e.preventDefault(); openTool(); }
+    else if(e.key==='Escape'){ closeRes(); }
+  });
+  function openTool(){
+    if(!list.length){ run(); }
+    var t=list[cur>-1?cur:0]; if(t)window.open(BASE+'/'+t.s,'_blank','noopener');
+  }
+  go.addEventListener('click',openTool);
+  clr.addEventListener('click',function(){ input.value=''; run(); input.focus(); });
+  document.addEventListener('click',function(e){ if(!$('searchBox').contains(e.target))closeRes(); });
+  function focusSearch(){
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    setTimeout(function(){ input.focus({preventScroll:true}); },reduce?0:300);
+  }
+  $('navSearch').addEventListener('click',focusSearch);
+  document.addEventListener('keydown',function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){ e.preventDefault(); focusSearch(); }
+    if(e.key==='Escape'&&menu.classList.contains('open')){ closeMenu(); ham.focus(); }
+  });
+
+  /* ---------- BACK TO TOP ---------- */
+  var tt=$('toTop'),tk=false;
+  function chk(){ tt.classList.toggle('show',window.pageYOffset>400); tk=false; }
+  window.addEventListener('scroll',function(){ if(!tk){ tk=true; requestAnimationFrame(chk); } },{passive:true}); chk();
+
+  /* ---------- HEADER HIDES ON SCROLL DOWN, RETURNS ON SCROLL UP ---------- */
+  var n=document.querySelector('.nav'),l=window.scrollY,tg=false;
+  function f(){ var y=window.scrollY,d=y-l; if(Math.abs(d)>6){ n.classList.toggle('up',d>0&&y>120); l=y; } if(y<40)n.classList.remove('up'); tg=false; }
+  window.addEventListener('scroll',function(){ if(!tg){ tg=true; requestAnimationFrame(f); } },{passive:true});
+})();
+</script>
+</body>
+</html>
