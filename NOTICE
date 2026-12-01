@@ -1,0 +1,18 @@
+WonderPDF (wonderpdf)
+Copyright 2026 Mayank Shrivastava (Wondermayank)
+https://wondermayank.in/
+https://github.com/wondermayank/wonderpdf
+
+This product includes software developed by Wondermayank.
+
+IMPORTANT - what the licenses cover:
+The MIT and Apache-2.0 licenses in this repository cover the SOURCE CODE written by
+Wondermayank, in the pdf/ and pdftotext/ folders. The name "Wondermayank", "ThunderPDF",
+the logos and the mascots Tiny and Byte are brand assets and are NOT covered.
+
+Third-party libraries used in the browser for reading, creating and encrypting PDFs and
+for OCR keep their own licenses and terms. List each one below with its author and
+license, and keep their license files when you copy or redistribute them.
+
+Third-party components:
+- (Add each library here, for example the PDF library and the OCR library.)
